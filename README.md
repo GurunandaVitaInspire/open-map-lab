@@ -2,6 +2,8 @@
 
 **Making Education Interactive, Accessible, and Free for Everyone.**
 
+By **V.V. Ramana Murthy, M.Sc, B.Ed.** · ZPHS, Gurajanapalli
+
 An open-source, completely free, interactive geography platform built with React Native + Expo + React Native Web. One codebase runs on Android, iOS, desktop browsers and classroom smartboards. No accounts, no ads, no paid features.
 
 ## What's here today
@@ -74,6 +76,7 @@ assets/scene/         Landing imagery: Earth, clouds, balloon (public domain / C
 public/scene/         Sea video loop (WebM + MP4) served as static files on the web
 src/components/Looping.tsx  GPU-friendly looping animation (CSS on web, native driver on apps)
 assets/fonts/         Subset Baloo 2 and Nunito fonts (OFL)
+assets/brand/logo.svg Open Map Lab logo (source); the app, favicon and Android/iOS icons are rendered from it
 src/lib/jigsaw.ts     Jigsaw cutter (knobbed piece outlines)
 assets/sounds/        CC0 audio (see CREDITS.md)
 src/data/maps.ts      Map registry — add new maps here

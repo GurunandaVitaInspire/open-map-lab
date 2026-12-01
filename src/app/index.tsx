@@ -46,7 +46,11 @@ const QUESTS: Quest[] = [
   { key: 'world', game: 'place', map: 'world', art: 'world', title: 'World Explorer', subtitle: 'Drag countries onto the world map', tint: '#DFF1FB', clip: colors.sky, clipDark: '#2B7FD1', bestKey: 'world' },
 ];
 
-const FEATURES = ['100% free', 'Open source', 'No sign-up', 'No ads', 'Works on smartboards', 'India & World maps', 'Made for classrooms', 'by VitaInspire'];
+/** Who made Open Map Lab (shown under the title, in the ticker and in the footer). */
+const AUTHOR = 'V.V. Ramana Murthy, M.Sc, B.Ed.';
+const SCHOOL = 'ZPHS, Gurajanapalli';
+
+const FEATURES = ['100% free', 'Open source', 'No sign-up', 'No ads', 'Works on smartboards', 'India & World maps', 'Made for classrooms', 'by V.V. Ramana Murthy'];
 
 const starsFor = (best: number | null) => (best === null ? 0 : best >= 90 ? 3 : best >= 70 ? 2 : best >= 45 ? 1 : 0);
 
@@ -251,7 +255,7 @@ export default function Home() {
                 <Ticker s={s} />
                 <Text style={[styles.footer, { fontSize: s(12), paddingHorizontal: s(20) }]}>
                   Map data: Natural Earth (public domain) · India states & districts: udit-001/india-maps-data{'\n'}
-                  Sounds & music: Kenney and TinyWorlds (CC0) · Earth: NASA · Sea, clouds & balloon: CC0 · Made with care by VitaInspire
+                  Sounds & music: Kenney and TinyWorlds (CC0) · Earth: NASA · Sea, clouds & balloon: CC0 · Made with care by {AUTHOR} · {SCHOOL}
                 </Text>
               </View>
             </RealSea>
@@ -287,21 +291,32 @@ export default function Home() {
 
 function NavBar({ s, board }: { s: (n: number) => number; board: boolean }) {
   const motionPref = useMotionPreference();
+  const byline = `${AUTHOR} · ${SCHOOL}`;
   return (
-    <View style={[styles.nav, { paddingHorizontal: s(20), paddingTop: s(14), gap: s(10) }]}>
-      <View style={[styles.logo, { width: s(46), height: s(46), borderRadius: s(14) }]}>
-        <Image source={require('../../assets/brand/vitainspire-mark-160.png')} style={{ width: '84%', height: '84%' }} resizeMode="contain" accessibilityLabel="VitaInspire logo" />
+    <View style={{ paddingHorizontal: s(20), paddingTop: s(14), gap: s(4) }}>
+      <View style={[styles.nav, { gap: s(10) }]}>
+        <View style={[styles.logo, { width: s(46), height: s(46), borderRadius: s(13) }]}>
+          <Image source={require('../../assets/brand/logo.png')} style={{ width: '100%', height: '100%' }} resizeMode="cover" accessibilityLabel="Open Map Lab logo" />
+        </View>
+        <View style={{ flex: 1 }}>
+          <Text style={[styles.brand, { fontSize: s(board ? 22 : 19) }]}>Open Map Lab</Text>
+          {board && (
+            <Text style={[styles.byline, { fontSize: s(12) }]} numberOfLines={1}>
+              {byline}
+            </Text>
+          )}
+        </View>
+        <IconButton accessibilityLabel={motionPref ? 'Pause motion' : 'Play motion'} size={s(42)} onPress={toggleMotion}>
+          <MotionIcon size={s(20)} on={motionPref} />
+        </IconButton>
+        <SoundButtons s={s} />
       </View>
-      <View style={{ flex: 1 }}>
-        <Text style={[styles.brand, { fontSize: s(board ? 22 : 19) }]}>Open Map Lab</Text>
-        <Text style={[styles.byline, { fontSize: s(11) }]} numberOfLines={1}>
-          {board ? 'by VitaInspire · Empowering Through AI' : 'by VitaInspire'}
+      {/* phones: the title column is too narrow, so the name gets its own line under the bar */}
+      {!board && (
+        <Text style={[styles.byline, { fontSize: 12 }]} numberOfLines={1} adjustsFontSizeToFit>
+          {byline}
         </Text>
-      </View>
-      <IconButton accessibilityLabel={motionPref ? 'Pause motion' : 'Play motion'} size={s(42)} onPress={toggleMotion}>
-        <MotionIcon size={s(20)} on={motionPref} />
-      </IconButton>
-      <SoundButtons s={s} />
+      )}
     </View>
   );
 }
@@ -435,13 +450,12 @@ const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: '#5FB2EE' },
   nav: { flexDirection: 'row', alignItems: 'center' },
   logo: {
-    backgroundColor: colors.surface,
-    alignItems: 'center',
-    justifyContent: 'center',
-    borderWidth: 2,
-    borderColor: colors.line,
-    borderBottomWidth: 4,
-    borderBottomColor: colors.surfaceLip,
+    overflow: 'hidden',
+    shadowColor: '#1E1856',
+    shadowOpacity: 0.25,
+    shadowRadius: 8,
+    shadowOffset: { width: 0, height: 3 },
+    elevation: 4,
   },
   brand: { fontFamily: fonts.display, color: colors.ink, lineHeight: 26 },
   byline: { fontFamily: fonts.bodyBold, color: '#173A63' },
