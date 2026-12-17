@@ -2,10 +2,10 @@ import { router } from 'expo-router';
 import { useEffect, useRef, type ReactNode } from 'react';
 import { Animated, Easing, Platform, ScrollView, StyleSheet, Text, View } from 'react-native';
 import Svg, { Circle } from 'react-native-svg';
-import { playSfx, toggleMusic, toggleSfx, useSoundSettings } from '../lib/sound';
+import { playSfx, say, stopVoice, toggleMusic, toggleSfx, toggleVoice, useSoundSettings } from '../lib/sound';
 import { colors, fonts, rate, RATING_LEGEND } from '../theme';
 import { Looping } from './Looping';
-import { BackIcon, ExpandIcon, FlameIcon, MusicIcon, SpeakerIcon, StarIcon } from './icons';
+import { BackIcon, ExpandIcon, FlameIcon, MusicIcon, SpeakerIcon, StarIcon, VoiceIcon } from './icons';
 import { Button, Card, IconButton, Label, Pill } from './ui';
 
 type S = (n: number) => number;
@@ -19,11 +19,21 @@ function toggleFullscreen() {
   else d.documentElement.requestFullscreen?.();
 }
 
-/** Music and sound-effect toggles. */
+function VoiceButton({ s }: { s: S }) {
+  const { voice } = useSoundSettings();
+  return (
+    <IconButton accessibilityLabel={voice ? 'Turn Telugu voice off' : 'Turn Telugu voice on'} size={s(42)} onPress={toggleVoice}>
+      <VoiceIcon size={s(21)} on={voice} />
+    </IconButton>
+  );
+}
+
+/** Voice, music and sound-effect toggles. */
 export function SoundButtons({ s }: { s: S }) {
   const { sfx, music } = useSoundSettings();
   return (
     <>
+      <VoiceButton s={s} />
       <IconButton accessibilityLabel={music ? 'Turn music off' : 'Turn music on'} size={s(42)} onPress={toggleMusic}>
         <MusicIcon size={s(19)} on={music} />
       </IconButton>
@@ -50,6 +60,7 @@ type TopBarProps = {
 /** Shared game header: back, title + progress, stars, streak, sound and full-screen controls. */
 export function GameTopBar({ s, board, title, subtitle, done, total, stars, streak, extra }: TopBarProps) {
   const progress = total ? Math.min(1, done / total) : 0;
+  useEffect(() => stopVoice, []); // leaving the game
   return (
     <View style={[styles.topBar, { paddingHorizontal: s(14), paddingVertical: s(10), gap: s(10) }]}>
       <IconButton
@@ -90,7 +101,7 @@ export function GameTopBar({ s, board, title, subtitle, done, total, stars, stre
         </Pill>
       )}
       {board && extra}
-      {board && <SoundButtons s={s} />}
+      {board ? <SoundButtons s={s} /> : <VoiceButton s={s} />}
       {Platform.OS === 'web' && board && (
         <IconButton accessibilityLabel="Toggle full screen" size={s(42)} onPress={toggleFullscreen}>
           <ExpandIcon size={s(18)} />
@@ -169,18 +180,25 @@ type ResultsProps = {
   headline?: { label: string; value: string; color?: string };
   /** hide the per-tier breakdown (e.g. puzzle) */
   hideBreakdown?: boolean;
+  /** voice line to say before the usual ones */
+  voiceFirst?: string | false;
   onAgain: () => void;
   onHome: () => void;
 };
 
 /** End-of-round card shared by all games. */
-export function RoundResults({ s, board, scores, names, points, stars, newBest, headline, hideBreakdown, onAgain, onHome }: ResultsProps) {
+export function RoundResults({ s, board, scores, names, points, stars, newBest, headline, hideBreakdown, voiceFirst, onAgain, onHome }: ResultsProps) {
   const average = scores.length ? Math.round(scores.reduce((a, b) => a + b, 0) / scores.length) : 0;
   const roundStars = average >= 90 ? 3 : average >= 70 ? 2 : average >= 45 ? 1 : 0;
   const message =
     average >= 90 ? 'Legendary explorer!' : average >= 70 ? 'Great expedition!' : average >= 45 ? 'Good effort!' : "Practice makes perfect — let's go again!";
   const counts = RATING_LEGEND.map((l) => ({ ...l, n: scores.filter((v) => rate(v).tier === l.tier).length }));
   const weak = names.filter((_, i) => scores[i] < 50).slice(0, 6);
+  // newBest arrives a moment after the card appears, so it starts the lines again
+  useEffect(() => {
+    say(voiceFirst, 'round.complete', newBest && 'round.newBest', roundStars === 1 ? 'round.1star' : `round.${roundStars}stars`, weak.length > 0 && 'round.practise');
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [newBest]);
   const head = headline ?? { label: 'Accuracy', value: `${average}%`, color: rate(average).color };
 
   return (

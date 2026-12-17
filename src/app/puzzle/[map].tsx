@@ -14,7 +14,7 @@ import { puzzleScore, shuffle } from '../../lib/game';
 import { PUZZLE_SIZES, makeJigsaw, type Jigsaw, type Piece } from '../../lib/jigsaw';
 import { saveBest } from '../../lib/progress';
 import { GPU_LAYER, LIFT_SHADOW, SPRING, haptic, makeLean } from '../../lib/feel';
-import { playSfx } from '../../lib/sound';
+import { playSfx, say } from '../../lib/sound';
 import { colors, fonts, rate, useLayoutMode } from '../../theme';
 
 const fmtTime = (sec: number) => `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
@@ -87,6 +87,8 @@ export default function PuzzleGame() {
       return next.length === cur.length && next.every((v, i) => v === cur[i]) ? cur : next;
     });
   }, [L, order, placed]);
+
+  useEffect(() => say('jigsaw.start'), [round]);
 
   // timer
   useEffect(() => {
@@ -190,12 +192,14 @@ export default function PuzzleGame() {
       setSlotPieces((sp) => sp.map((x) => (x === id ? null : x)));
       setParty({ kind: 'sparkle', origin: t, caption: '', n: Date.now() });
     });
+    say('jigsaw.fit');
     setMessage({ text: 'Perfect fit!', tone: 'ok' });
   };
 
   const miss = (id: string) => {
     setMisses((m) => ({ ...m, [id]: (m[id] ?? 0) + 1 }));
     playSfx('wrong');
+    say('jigsaw.miss');
     setMessage({ text: "That piece doesn't fit there — look at the names and shapes!", tone: 'miss' });
     backToSlot(id);
   };
@@ -236,6 +240,7 @@ export default function PuzzleGame() {
     setHeld(null);
     if (tap) {
       playSfx('tap');
+      if (selected !== id && !message) say('jigsaw.selected'); // same rule as the text under the board
       setSelected((cur) => (cur === id ? null : id));
       backToSlot(id); // set it back down in its spot on the table
       return;
@@ -288,6 +293,7 @@ export default function PuzzleGame() {
       Animated.timing(a.rot, { toValue: -8, duration: 120, useNativeDriver: false }),
       Animated.spring(a.rot, { toValue: L.slots[slotOf(id)]?.rot ?? 0, useNativeDriver: false }),
     ]).start();
+    say('jigsaw.hint');
     setMessage({ text: 'The glowing spot is where the wiggling piece goes.', tone: 'ok' });
   };
 
@@ -386,6 +392,7 @@ export default function PuzzleGame() {
                 newBest={newBest}
                 headline={{ label: 'Time', value: fmtTime(seconds), color: colors.ink }}
                 hideBreakdown
+                voiceFirst="jigsaw.done"
                 onAgain={restart}
                 onHome={() => router.replace('/')}
               />

@@ -12,16 +12,23 @@ import { RegionHighlight } from '../../components/RegionHighlight';
 import { useMapFrame } from '../../components/useMapFrame';
 import { Button, Card, Label } from '../../components/ui';
 import { getView, useMap, type MapDefinition, type Region } from '../../data/maps';
-import { buildQuestions, quizOptions, quizScore, regionWhere, shuffle, type DiagramMode } from '../../lib/game';
+import { buildQuestions, hintVoice, quizOptions, quizScore, regionWhere, shuffle, whereVoice, type DiagramMode } from '../../lib/game';
 import { saveBest } from '../../lib/progress';
-import { playSfx } from '../../lib/sound';
+import { playSfx, say } from '../../lib/sound';
 import { colors, fonts, rate, useLayoutMode } from '../../theme';
 
 /** One question: the blinking state, its four options, and what the student has tried so far. */
 type Question = { region: Region; options: Region[] };
 type Result = { region: Region; tries: number; score: number; points: number };
 
-const EUREKA = ['Eureka!', 'Spot on!', 'Brilliant!', 'You got it!', 'Map master!'];
+/** Text and its voice line. */
+const EUREKA: [string, string][] = [
+  ['Eureka!', 'quiz.right.1'],
+  ['Spot on!', 'quiz.right.2'],
+  ['Brilliant!', 'cheer.great.4'],
+  ['You got it!', 'quiz.right.3'],
+  ['Map master!', 'cheer.perfect.4'],
+];
 
 /** "Name the State" (India) and "Name the Country" (world): loads the map, then plays. */
 export default function Quiz() {
@@ -89,11 +96,22 @@ function QuizGame({ map }: { map: MapDefinition }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [finished]);
 
+  useEffect(() => {
+    if (q) say(`quiz.${unit}`);
+  }, [q, unit]);
+
+  // the neighbour named in the second hint: one that is not among the options, if there is one
+  const near = (q?.region.neighbors ?? []).map((id) => map.data.regions.find((r) => r.id === id)).filter((r): r is Region => !!r);
+  const hintRegion = near.find((r) => !q.options.includes(r)) ?? near[0];
+  // border lines were recorded for states only; for a country the voice repeats its continent
+  const bordersRecorded = unit === 'state';
+
   const pick = (opt: Region) => {
     if (!q || solved || wrong.includes(opt.id)) return;
     if (opt.id !== q.region.id) {
       playSfx('wrong');
       if (Platform.OS !== 'web') Haptics.notificationAsync(Haptics.NotificationFeedbackType.Warning).catch(() => {});
+      say('quiz.wrong', wrong.length && hintRegion && bordersRecorded ? `hint.border.${hintRegion.id}` : hintVoice(map, q.region));
       setWrong((w) => [...w, opt.id]);
       setStreak(0);
       return;
@@ -105,10 +123,12 @@ function QuizGame({ map }: { map: MapDefinition }) {
     setStreak(nextStreak);
     setResults((r) => [...r, { region: q.region, tries, score, points: score + bonus }]);
     const at = frame.toRoot(q.region.cx, q.region.cy);
+    const [eureka, eurekaVoice] = shuffle(EUREKA)[0];
+    say(tries === 1 && eurekaVoice, `quiz.try.${Math.min(tries, 3)}`, whereVoice(map, q.region), near.length > 0 && bordersRecorded && `state.near.${q.region.id}`);
     if (tries === 1) {
       playSfx('perfect');
       if (Platform.OS !== 'web') Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
-      setParty({ kind: 'perfect', origin: at, caption: shuffle(EUREKA)[0], n: Date.now() });
+      setParty({ kind: 'perfect', origin: at, caption: eureka, n: Date.now() });
     } else if (tries === 2) {
       playSfx('great');
       setParty({ kind: 'great', origin: at, caption: '', n: Date.now() });
@@ -138,14 +158,9 @@ function QuizGame({ map }: { map: MapDefinition }) {
   const total = questions.length;
   const hint =
     q && !solved && wrong.length >= 1
-      ? wrong.length === 1
-        ? `Hint: it is ${regionWhere(map, q.region)}.`
-        : (() => {
-            const n = q.region.neighbors?.map((id) => map.data.regions.find((r) => r.id === id)?.name).filter(Boolean) ?? [];
-            const notOption = n.filter((name) => !q.options.some((o) => o.name === name));
-            const shown = (notOption.length ? notOption : n)[0];
-            return shown ? `Hint: it shares a border with ${shown}.` : `Hint: it is ${regionWhere(map, q.region)}.`;
-          })()
+      ? wrong.length > 1 && hintRegion
+        ? `Hint: it shares a border with ${hintRegion.name}.`
+        : `Hint: it is ${regionWhere(map, q.region)}.`
       : '';
 
   const panel = finished ? (

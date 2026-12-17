@@ -17,7 +17,7 @@ import { MAP_META, prefetchMap } from '../data/maps';
 import type { DiagramMode } from '../lib/game';
 import { toggleMotion, useMotion, useMotionPreference } from '../lib/motion';
 import { getBestAny } from '../lib/progress';
-import { playSfx } from '../lib/sound';
+import { playSfx, say, stopVoice } from '../lib/sound';
 import { colors, fonts, useLayoutMode } from '../theme';
 
 const NATIVE = Platform.OS !== 'web';
@@ -93,12 +93,19 @@ export default function Home() {
     note: bests[q.bestKey] != null ? `Best ${bests[q.bestKey]}%` : undefined,
   }));
 
+  const guideVoice = (v: string) => (v === 'on' ? 'setup.jigsaw.guideOn' : 'setup.jigsaw.guideOff');
   const openQuest = (key: string) => {
     playSfx('tap');
     const q = QUESTS.find((x) => x.key === key);
     if (q?.map === 'world') prefetchMap('world'); // download while the setup sheet is open
     setGroup('');
     setOpen(key as QuestKey);
+    say(
+      `game.${key}`,
+      (key === 'quiz' || key === 'drag') && `setup.${key}.${mode}`,
+      key === 'jigsaw' && guideVoice(guide),
+      (key === 'jigsaw' || key === 'rivers') && `setup.${key}.note`,
+    );
   };
 
   const play = () => {
@@ -121,7 +128,10 @@ export default function Home() {
       { label: 'Inline', value: 'inline' },
     ],
     value: mode,
-    onChange: tapSet((v) => setMode(v as DiagramMode)),
+    onChange: tapSet((v) => {
+      setMode(v as DiagramMode);
+      if (quest.key === 'quiz' || quest.key === 'drag') say(`setup.${quest.key}.${v}`); // recorded for India only
+    }),
     help:
       quest.game === 'quiz'
         ? quest.map === 'world'
@@ -163,7 +173,10 @@ export default function Home() {
               { label: 'Off', value: 'off' },
             ],
             value: guide,
-            onChange: tapSet((v) => setGuide(v as 'on' | 'off')),
+            onChange: tapSet((v) => {
+              setGuide(v as 'on' | 'off');
+              say(guideVoice(v));
+            }),
             help: guide === 'on' ? 'A faint copy of the map on the board shows where pieces go.' : 'An empty board — use the state names on each piece.',
           },
         ]
@@ -264,7 +277,10 @@ export default function Home() {
 
         <SetupSheet
           open={open !== null}
-          onClose={() => setOpen(null)}
+          onClose={() => {
+            setOpen(null);
+            stopVoice();
+          }}
           title={quest.title}
           subtitle={quest.subtitle}
           art={<GameArt kind={quest.art} />}
@@ -294,12 +310,13 @@ function NavBar({ s, board }: { s: (n: number) => number; board: boolean }) {
   const byline = `${AUTHOR} · ${SCHOOL}`;
   return (
     <View style={{ paddingHorizontal: s(20), paddingTop: s(14), gap: s(4) }}>
-      <View style={[styles.nav, { gap: s(10) }]}>
+      <View style={[styles.nav, { gap: s(board ? 10 : 6) }]}>
         <View style={[styles.logo, { width: s(46), height: s(46), borderRadius: s(13) }]}>
           <Image source={require('../../assets/brand/logo.png')} style={{ width: '100%', height: '100%' }} resizeMode="cover" accessibilityLabel="Open Map Lab logo" />
         </View>
         <View style={{ flex: 1 }}>
-          <Text style={[styles.brand, { fontSize: s(board ? 22 : 19) }]}>Open Map Lab</Text>
+          {/* phones: two short lines beside the logo leave room for the four buttons */}
+          <Text style={[styles.brand, board ? { fontSize: s(22) } : { fontSize: s(18), lineHeight: s(21) }]}>Open Map Lab</Text>
           {board && (
             <Text style={[styles.byline, { fontSize: s(12) }]} numberOfLines={1}>
               {byline}

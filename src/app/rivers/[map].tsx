@@ -13,13 +13,13 @@ import { MapCanvas } from '../../components/MapCanvas';
 import { useMapFrame } from '../../components/useMapFrame';
 import { Button, Card, Label } from '../../components/ui';
 import { INDIA, getView } from '../../data/maps';
-import { cheer, shuffle } from '../../lib/game';
+import { cheer, cheerVoice, shuffle } from '../../lib/game';
 import { saveBest } from '../../lib/progress';
 import { RIVERS, riverTier, scoreRiver, type River, type Stroke } from '../../lib/rivers';
-import { playSfx } from '../../lib/sound';
+import { playSfx, say } from '../../lib/sound';
 import { colors, fonts, useLayoutMode } from '../../theme';
 
-type Result = { river: River; score: number; points: number; strokes: Stroke[] };
+type Result = { river: River; score: number; points: number; strokes: Stroke[]; message: string };
 
 const RIVER_BLUE = '#1E88E5';
 const NO_SCORES: Record<string, number> = {};
@@ -73,6 +73,10 @@ export default function RiversGame() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [finished]);
 
+  useEffect(() => {
+    if (river) say(`river.ask.${river.id}`, index === 0 && 'river.how');
+  }, [river, index]);
+
   // ---- freehand drawing on the map -----------------------------------------------
   const live = useRef({ locked: false, strokes: [] as Stroke[] });
   live.current.locked = checked || finished;
@@ -120,12 +124,14 @@ export default function RiversGame() {
     const nextStreak = score >= 75 ? streak + 1 : 0;
     const bonus = score >= 75 && nextStreak >= 2 ? Math.min(nextStreak, 5) * 10 : 0;
     setStreak(nextStreak);
-    setResults((r) => [...r, { river, score, points: score + bonus, strokes }]);
+    const message = cheer(tier);
+    setResults((r) => [...r, { river, score, points: score + bonus, strokes, message }]);
+    say(cheerVoice(tier, message), `river.flows.${river.id}`);
     const mid = river.pts[Math.floor(river.pts.length / 2)];
     const at = frame.toRoot(mid[0], mid[1]);
     playSfx(tier === 'perfect' ? 'perfect' : tier === 'great' ? 'great' : tier === 'good' ? 'correct' : 'wrong');
     if (tier === 'perfect' || tier === 'great' || tier === 'good') {
-      setParty({ kind: tier, origin: at, caption: tier === 'perfect' ? cheer('perfect') : '', n: Date.now() });
+      setParty({ kind: tier, origin: at, caption: tier === 'perfect' ? message : '', n: Date.now() });
       if (tier !== 'good' && Platform.OS !== 'web') Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
     }
   };
@@ -161,6 +167,7 @@ export default function RiversGame() {
       stars={stars}
       newBest={newBest}
       hideBreakdown
+      voiceFirst={average !== null && average >= 70 && 'river.expert'}
       onAgain={restart}
       onHome={() => router.replace('/')}
     />
@@ -314,7 +321,7 @@ function RiverResult({ result, s, board }: { result: Result; s: (n: number) => n
           </Pulse>
           <View style={{ flex: 1 }}>
             <Text style={[gameStyles.pct, { fontSize: s(board ? 30 : 24), color: TIER_COLOR[tier] }]}>{result.score}%</Text>
-            <Text style={[gameStyles.motivateText, { fontSize: s(15) }]}>{cheer(tier)}</Text>
+            <Text style={[gameStyles.motivateText, { fontSize: s(15) }]}>{result.message}</Text>
           </View>
         </View>
         <Text style={[gameStyles.tip, { fontSize: s(13) }]}>Tip: {flows}</Text>
@@ -327,7 +334,7 @@ function RiverResult({ result, s, board }: { result: Result; s: (n: number) => n
         <Text style={[gameStyles.pct, { fontSize: s(board ? 52 : 38), color: TIER_COLOR[tier] }]}>{result.score}%</Text>
         <View style={{ gap: 2 }}>
           <StarsRow count={starsFor(result.score)} size={s(board ? 26 : 20)} />
-          <Text style={{ fontFamily: fonts.display, fontSize: s(board ? 18 : 15), color: TIER_COLOR[tier] }}>{cheer(tier)}</Text>
+          <Text style={{ fontFamily: fonts.display, fontSize: s(board ? 18 : 15), color: TIER_COLOR[tier] }}>{result.message}</Text>
         </View>
       </View>
       <Text style={[gameStyles.sub, { fontSize: s(13) }]}>+{result.points} pts</Text>

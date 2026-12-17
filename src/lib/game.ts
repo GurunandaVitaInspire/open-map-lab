@@ -105,6 +105,16 @@ export function cheer(tier: keyof typeof CHEERS) {
   return pick(CHEERS[tier]);
 }
 
+// Keys of the recorded voice lines that match the texts in this file (see telugu-audio/lines.txt).
+export const cheerVoice = (tier: keyof typeof CHEERS, text: string) => `cheer.${tier}.${CHEERS[tier].indexOf(text) + 1}`;
+export const whereVoice = (map: MapDefinition, r: Region) => (map.id === 'india' ? `state.where.${r.id}` : `country.${r.id}`);
+export const hintVoice = (map: MapDefinition, r: Region) =>
+  `hint.${map.id === 'india' ? (stateDirections as Record<string, string>)[r.id] : r.group?.replace(' ', '-')}`;
+export function tipVoice(map: MapDefinition, r: Region, dx: number, dy: number): string[] {
+  const off = compass(dx, dy);
+  return off ? [whereVoice(map, r), `tooFar.${off}`] : [whereVoice(map, r)];
+}
+
 function compass(dx: number, dy: number): string {
   // dx east+, dy south+ (screen space). Returns e.g. "north-west"
   const len = Math.hypot(dx, dy) || 1;

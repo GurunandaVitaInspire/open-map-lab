@@ -1,4 +1,4 @@
-import Svg, { Circle, Path } from 'react-native-svg';
+import Svg, { Circle, Path, Text as SvgText } from 'react-native-svg';
 import { colors } from '../theme';
 
 const STAR = 'M12 2.2l2.95 6.1 6.7.92-4.9 4.63 1.2 6.65L12 17.3l-5.95 3.2 1.2-6.65-4.9-4.63 6.7-.92z';
@@ -64,6 +64,20 @@ export function SpeakerIcon({ size = 20, on = true, color = colors.ink }: { size
       ) : (
         <Path d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke={colors.coral} strokeWidth={2.4} strokeLinecap="round" />
       )}
+    </Svg>
+  );
+}
+
+/** Speech bubble with the Telugu letter "te". */
+export function VoiceIcon({ size = 20, on = true, color = colors.ink }: { size?: number; on?: boolean; color?: string }) {
+  const tint = on ? color : '#B5ADD3';
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24">
+      <Path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-7l-5 4v-4H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z" fill="none" stroke={tint} strokeWidth={2.2} strokeLinejoin="round" />
+      <SvgText x={12} y={14.8} fontSize={11} fontWeight="bold" textAnchor="middle" fill={tint}>
+        తె
+      </SvgText>
+      {!on && <Path d="M3 2l18 18" stroke={colors.coral} strokeWidth={2.4} strokeLinecap="round" />}
     </Svg>
   );
 }

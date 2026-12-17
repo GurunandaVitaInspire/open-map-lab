@@ -13,10 +13,10 @@ import { RegionHighlight } from '../../components/RegionHighlight';
 import { RegionShape, fitScale } from '../../components/RegionShape';
 import { Button, Card, Label, Pill } from '../../components/ui';
 import { getView, useMap, type MapDefinition, type Region } from '../../data/maps';
-import { buildQuestions, cheer, measurePlacement, placementTip, pointsFor, type DiagramMode, type Placement } from '../../lib/game';
+import { buildQuestions, cheer, cheerVoice, measurePlacement, placementTip, pointsFor, tipVoice, whereVoice, type DiagramMode, type Placement } from '../../lib/game';
 import { saveBest } from '../../lib/progress';
 import { GPU_LAYER, LIFT_SHADOW, SPRING, haptic, makeLean, tiltDeg } from '../../lib/feel';
-import { playSfx } from '../../lib/sound';
+import { playSfx, say } from '../../lib/sound';
 import { colors, fonts, rate, useLayoutMode } from '../../theme';
 
 type Answer = {
@@ -116,6 +116,10 @@ function PlayGame({ map }: { map: MapDefinition }) {
     setParty(null);
     setIndex((i) => i + 1);
   };
+
+  useEffect(() => {
+    if (current) say(map.id === 'india' ? `state.ask.${current.id}` : 'drag.country', index === 0 && 'drag.drop');
+  }, [current, index, map.id]);
 
   // Save the best score once a round finishes, and celebrate a strong round.
   useEffect(() => {
@@ -252,6 +256,12 @@ function PlayGame({ map }: { map: MapDefinition }) {
         tip: placement && acc < 80 ? placementTip(map, region, dx, dy) : '',
       },
     ]);
+    say(
+      placement ? cheerVoice(tier, message) : 'drag.skipped',
+      ...(placement && acc < 80 ? tipVoice(map, region, dx, dy) : []),
+      // how to fix a drop is explained once a round
+      acc < 100 && answers.every((a) => a.placement?.accuracy === 100) && 'drag.fix',
+    );
     playSfx(!placement ? 'tap' : tier === 'perfect' ? 'perfect' : tier === 'great' ? 'great' : tier === 'good' ? 'correct' : 'wrong');
     if (placement && (tier === 'perfect' || tier === 'great' || tier === 'good')) {
       const at = toRoot(region.cx, region.cy);
@@ -285,6 +295,7 @@ function PlayGame({ map }: { map: MapDefinition }) {
       setDragging(false);
       setFixed(true);
       setAttempt(null);
+      say('drag.fixed', !answer?.tip && whereVoice(map, current));
       playSfx('snap');
       setParty({ kind: 'sparkle', origin: toRoot(current.cx, current.cy), caption: '', n: Date.now() });
       return;

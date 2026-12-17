@@ -31,6 +31,8 @@ Six games, picked from the home screen:
 
 **Sound:** CC0 sound effects for taps, pick-up, drop, snap, correct, wrong and rewards, plus an optional background music loop. Effects are on and music is off by default; both toggles live on the home screen and in the game header on big screens, and are remembered on the device. Credits: [assets/sounds/CREDITS.md](assets/sounds/CREDITS.md).
 
+**Telugu voice:** a recorded Telugu-English voice reads the questions, hints, tips, facts and results. It is on by default; the speech-bubble button (తె) turns it off. The text on screen stays in English. The 396 clips are in `assets/voice/te/`, one per line of `telugu-audio/lines.txt`.
+
 **Two layouts, same game**
 - *Phone* (narrow screens): map on top, shape tray at the bottom.
 - *Board* (≥1000 px wide, or landscape tablets): large map with a side panel, larger type that scales with screen width, and a full-screen button on the web.
@@ -68,7 +70,7 @@ While OneDrive is still syncing a newly created file, Node reports it as a symbo
 src/app/              Expo Router screens (index = landing page, play/ = Drag the State + World Explorer,
                       quiz/ = Name the State + Name the Country, puzzle/ = India Jigsaw, rivers/ = India Rivers)
 src/components/       MapCanvas (base map), RegionShape (piece), GameUI (shared header/results), Celebration, ui
-src/lib/sound.ts      Sound effects and music (expo-audio)
+src/lib/sound.ts      Sound effects, music and the Telugu voice (expo-audio)
 src/lib/motion.ts     Pause-motion / reduced-motion setting
 src/lib/feel.ts       Shared drag physics (springs, lean, haptics, GPU layers)
 src/components/home/  Landing page pieces: HangingCards, Sky (clouds, balloons), Globe, RealSea
@@ -79,6 +81,9 @@ assets/fonts/         Subset Baloo 2 and Nunito fonts (OFL)
 assets/brand/logo.svg Open Map Lab logo (source); the app, favicon and Android/iOS icons are rendered from it
 src/lib/jigsaw.ts     Jigsaw cutter (knobbed piece outlines)
 assets/sounds/        CC0 audio (see CREDITS.md)
+assets/voice/te/      Telugu voice clips, named by key
+telugu-audio/         The voice script, and where each line sits in the full recording (timestamps.txt)
+scripts/build-telugu-script.mjs  Writes the voice script and src/data/voiceClips.ts
 src/data/maps.ts      Map registry — add new maps here
 src/data/generated/   Pre-projected SVG path data (built by the script below)
 src/lib/game.ts       Question generation and drop checking
