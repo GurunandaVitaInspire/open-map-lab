@@ -102,7 +102,7 @@ export default function Home() {
     setOpen(key as QuestKey);
     say(
       `game.${key}`,
-      (key === 'quiz' || key === 'drag') && `setup.${key}.${mode}`,
+      q?.game !== 'puzzle' && q?.game !== 'rivers' && `setup.${key}.${mode}`, // the map style choice
       key === 'jigsaw' && guideVoice(guide),
       (key === 'jigsaw' || key === 'rivers') && `setup.${key}.note`,
     );
@@ -130,7 +130,7 @@ export default function Home() {
     value: mode,
     onChange: tapSet((v) => {
       setMode(v as DiagramMode);
-      if (quest.key === 'quiz' || quest.key === 'drag') say(`setup.${quest.key}.${v}`); // recorded for India only
+      say(`setup.${quest.key}.${v}`); // Telugu has these for India only
     }),
     help:
       quest.game === 'quiz'

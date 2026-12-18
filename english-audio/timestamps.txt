@@ -1,0 +1,450 @@
+number | start | end | key | transcript (times in the full recording)
+001 | 00:00.00 | 00:11.55 | home | Welcome to Open Map Lab! Your map adventure starts now. There are six free games here. Drag, spot, build and draw your way across India and the world.
+002 | 00:11.86 | 00:17.69 | game.jigsaw | India Jigsaw. Build the map of India, one labelled piece at a time.
+003 | 00:18.01 | 00:22.95 | game.quiz | Name the State. Watch for the blinking state, then pick its correct name.
+004 | 00:23.30 | 00:28.75 | game.drag | Drag the State. Pick up each state and drop it in its home on the map.
+005 | 00:29.13 | 00:35.37 | game.rivers | India Rivers. Draw the path of each river on the map, all by yourself.
+006 | 00:35.69 | 00:40.52 | game.quizWorld | Name the Country. Watch for the blinking country, then pick its correct name.
+007 | 00:40.82 | 00:46.50 | game.world | World Explorer. Drag each country to its right place on the world map.
+008 | 00:46.90 | 00:53.26 | setup.drag.outline | This map shows only the outer border of India. You work out where each state sits.
+009 | 00:53.62 | 00:59.37 | setup.drag.inline | This map shows every state border, and each shape shows its district borders too.
+010 | 00:59.70 | 01:05.04 | setup.quiz.outline | Only India's border and the blinking state are shown. A real challenge!
+011 | 01:05.38 | 01:10.60 | setup.quiz.inline | All the state borders are shown. This is easier, and great for beginners.
+012 | 01:10.97 | 01:18.25 | setup.world.outline | This map shows only the coastlines, with no country borders. You work out where each country sits.
+013 | 01:18.58 | 01:24.07 | setup.world.inline | This map shows every country border, so you can see where each one fits.
+014 | 01:24.42 | 01:29.50 | setup.quizWorld.outline | Only the coastlines and the blinking country are shown. A real challenge!
+015 | 01:29.86 | 01:34.95 | setup.quizWorld.inline | All the country borders are shown. This is easier, and great for beginners.
+016 | 01:35.31 | 01:42.56 | setup.jigsaw.guideOn | With the picture guide on, a faint copy of the map on the board shows where each piece goes.
+017 | 01:42.90 | 01:50.10 | setup.jigsaw.guideOff | With the picture guide off, the board is empty. Read the state name on each piece to find its spot.
+018 | 01:50.51 | 01:58.84 | setup.jigsaw.note | Pieces come out of the box a few at a time. Drag them onto the board, or tap a piece and then tap its spot.
+019 | 01:59.22 | 02:07.67 | setup.rivers.note | Start at the green dot and draw the river with your finger or mouse. The faint state borders help you find your way.
+020 | 02:08.02 | 02:13.37 | drag.drop | Pick up the shape, move it over the map, and drop it where you think it belongs.
+021 | 02:13.74 | 02:18.33 | drag.country.1 | Here is a new country. Drag it to its place on the world map.
+022 | 02:18.73 | 02:22.32 | drag.country.2 | Where does this country belong? Drag it onto the map.
+023 | 02:22.73 | 02:27.27 | drag.country.3 | Let's find this country's home. Drop it where you think it is.
+024 | 02:27.62 | 02:31.69 | drag.skipped.1 | Skipped. Look at the green outline and remember where it is.
+025 | 02:31.73 | 02:37.34 | drag.skipped.2 | No problem, we skipped this one. The green outline shows its real place.
+026 | 02:37.70 | 02:42.65 | drag.skipped.3 | Let's skip this one. Study the green outline, so you know it next time.
+027 | 02:42.98 | 02:51.64 | drag.fix | Now drag it into the glowing spot. Placing it yourself helps you remember. There are no points here, it's just practice!
+028 | 02:52.01 | 02:54.57 | drag.fixed.1 | Great, now you know where it is!
+029 | 02:54.90 | 02:58.29 | drag.fixed.2 | That's the spot. You'll remember it next time.
+030 | 02:58.66 | 03:01.14 | drag.fixed.3 | Well done! Now it's in the right place.
+031 | 03:01.46 | 03:04.65 | streak.1 | That's a streak! You earned bonus points.
+032 | 03:04.99 | 03:08.58 | streak.2 | Another great one in a row. Bonus points for you!
+033 | 03:08.90 | 03:12.31 | streak.3 | Your streak is on fire! Keep it going.
+034 | 03:12.67 | 03:15.72 | tooFar.north.1 | You placed it a little too far north.
+035 | 03:16.01 | 03:21.08 | tooFar.north.2 | That was a bit too far north. Next time, move it a little south.
+036 | 03:21.38 | 03:24.77 | tooFar.south.1 | You placed it a little too far south.
+037 | 03:25.14 | 03:30.10 | tooFar.south.2 | That was a bit too far south. Next time, move it a little north.
+038 | 03:30.42 | 03:33.41 | tooFar.east.1 | You placed it a little too far east.
+039 | 03:33.77 | 03:38.91 | tooFar.east.2 | That was a bit too far east. Next time, move it a little west.
+040 | 03:39.30 | 03:42.25 | tooFar.west.1 | You placed it a little too far west.
+041 | 03:42.57 | 03:47.42 | tooFar.west.2 | That was a bit too far west. Next time, move it a little east.
+042 | 03:47.78 | 03:51.00 | tooFar.north-east.1 | You placed it a little too far north east.
+043 | 03:51.38 | 03:56.91 | tooFar.north-east.2 | That was a bit too far north east. Next time, move it a little south west.
+044 | 03:57.30 | 04:01.01 | tooFar.north-west.1 | You placed it a little too far north west.
+045 | 04:01.37 | 04:07.60 | tooFar.north-west.2 | That was a bit too far north west. Next time, move it a little south east.
+046 | 04:07.93 | 04:11.79 | tooFar.south-east.1 | You placed it a little too far south east.
+047 | 04:12.18 | 04:17.92 | tooFar.south-east.2 | That was a bit too far south east. Next time, move it a little north west.
+048 | 04:18.26 | 04:21.77 | tooFar.south-west.1 | You placed it a little too far south west.
+049 | 04:22.09 | 04:28.10 | tooFar.south-west.2 | That was a bit too far south west. Next time, move it a little north east.
+050 | 04:28.41 | 04:30.73 | cheer.perfect.1 | Bullseye! Right on target!
+051 | 04:31.05 | 04:34.30 | cheer.perfect.2 | Geo genius! That's exactly right.
+052 | 04:34.68 | 04:38.80 | cheer.perfect.3 | Pinpoint perfect! Not even a tiny bit off.
+053 | 04:39.14 | 04:42.08 | cheer.perfect.4 | Map master! You really know this map.
+054 | 04:42.49 | 04:45.38 | cheer.perfect.5 | Nailed it! What a great answer.
+055 | 04:45.70 | 04:48.31 | cheer.great.1 | Awesome! That was really good.
+056 | 04:48.66 | 04:52.72 | cheer.great.2 | So close to perfect! Just a tiny bit off.
+057 | 04:53.06 | 04:56.10 | cheer.great.3 | Sharp eyes! You found the right area.
+058 | 04:56.42 | 04:58.39 | cheer.great.4 | Brilliant! Well done.
+059 | 04:58.74 | 05:00.54 | cheer.good.1 | Nice! That's a good try.
+060 | 05:00.90 | 05:03.66 | cheer.good.2 | Getting there! You're close.
+061 | 05:04.02 | 05:07.18 | cheer.good.3 | Good placement! You're in the right region.
+062 | 05:07.54 | 05:12.09 | cheer.close.1 | Almost! Look at its neighbours, and you'll get the next one.
+063 | 05:12.43 | 05:17.46 | cheer.close.2 | Every explorer misses sometimes. Take a deep breath, you can do this!
+064 | 05:17.54 | 05:21.94 | cheer.close.3 | You're learning, and that's how great map makers start.
+065 | 05:22.26 | 05:26.22 | cheer.missed.1 | Don't worry! Look at the green outline and remember it.
+066 | 05:26.58 | 05:30.95 | cheer.missed.2 | Mistakes help draw the map in your memory. Keep going!
+067 | 05:31.33 | 05:35.34 | cheer.missed.3 | Focus mode on! You can totally get the next one.
+068 | 05:35.70 | 05:43.38 | quiz.how | One place on the map is blinking. Tap its correct name from the four choices. If you miss, you'll hear a clue.
+069 | 05:43.70 | 05:46.19 | quiz.state.1 | Which state is blinking on the map?
+070 | 05:46.57 | 05:49.52 | quiz.state.2 | Look at the blinking state. What is its name?
+071 | 05:49.89 | 05:53.41 | quiz.state.3 | Here is the next one. Can you name this state?
+072 | 05:53.78 | 05:55.91 | quiz.country.1 | Which country is blinking on the map?
+073 | 05:56.25 | 05:59.44 | quiz.country.2 | Look at the blinking country. What is its name?
+074 | 05:59.78 | 06:03.09 | quiz.country.3 | Here is the next one. Can you name this country?
+075 | 06:03.45 | 06:06.98 | quiz.wrong.1 | Not that one, but you can do it! Here's a clue.
+076 | 06:07.31 | 06:10.39 | quiz.wrong.2 | Hmm, not quite. Listen to this hint.
+077 | 06:10.74 | 06:14.10 | quiz.wrong.3 | That's a different place. Let this clue guide you.
+078 | 06:14.50 | 06:16.41 | quiz.right.1 | Eureka! You found it!
+079 | 06:16.81 | 06:19.33 | quiz.right.2 | Spot on! That's the right answer.
+080 | 06:19.70 | 06:22.07 | quiz.right.3 | You got it! Well done.
+081 | 06:22.43 | 06:25.32 | quiz.try.1.1 | Right on the first try. Perfect!
+082 | 06:25.74 | 06:28.76 | quiz.try.1.2 | First try, full points. Excellent!
+083 | 06:29.13 | 06:32.38 | quiz.try.1.3 | You knew it straight away. Perfect score!
+084 | 06:32.75 | 06:35.93 | quiz.try.2.1 | You got it on the second try. Well done!
+085 | 06:36.26 | 06:39.50 | quiz.try.2.2 | Second try, and you found it. Nice work!
+086 | 06:39.86 | 06:42.86 | quiz.try.2.3 | That's right! The clue helped you get there.
+087 | 06:43.14 | 06:45.83 | quiz.try.3.1 | You found it! Keep practising this one.
+088 | 06:46.17 | 06:50.55 | quiz.try.3.2 | There it is! A little more practice and you'll know it by heart.
+089 | 06:50.89 | 06:54.64 | quiz.try.3.3 | Got it in the end. Remember this one for next time.
+090 | 06:54.97 | 06:57.85 | hint.north | This state is in the north of India.
+091 | 06:58.17 | 07:01.07 | hint.south | This state is in the south of India.
+092 | 07:01.47 | 07:03.85 | hint.east | This state is in the east of India.
+093 | 07:04.18 | 07:06.89 | hint.west | This state is in the west of India.
+094 | 07:07.21 | 07:10.49 | hint.north-east | This state is in the north east of India.
+095 | 07:10.82 | 07:13.78 | hint.north-west | This state is in the north west of India.
+096 | 07:14.10 | 07:17.38 | hint.south-east | This state is in the south east of India.
+097 | 07:17.70 | 07:20.44 | hint.south-west | This state is in the south west of India.
+098 | 07:20.81 | 07:23.42 | hint.central | This state is in central India.
+099 | 07:23.78 | 07:25.93 | hint.Africa | This country is in Africa.
+100 | 07:26.27 | 07:28.27 | hint.Asia | This country is in Asia.
+101 | 07:28.58 | 07:30.56 | hint.Europe | This country is in Europe.
+102 | 07:30.90 | 07:33.44 | hint.North-America | This country is in North America.
+103 | 07:33.77 | 07:36.27 | hint.Oceania | This country is in Oceania.
+104 | 07:36.57 | 07:38.93 | hint.South-America | This country is in South America.
+105 | 07:39.30 | 07:42.10 | hint.border.andhra-pradesh | It shares a border with Andhra Pradesh.
+106 | 07:42.42 | 07:45.49 | hint.border.arunachal-pradesh | It shares a border with Arunachal Pradesh.
+107 | 07:45.87 | 07:48.51 | hint.border.assam | It shares a border with Assam.
+108 | 07:48.91 | 07:51.11 | hint.border.bihar | It shares a border with Bihar.
+109 | 07:51.47 | 07:53.83 | hint.border.chandigarh | It shares a border with Chandigarh.
+110 | 07:54.18 | 07:56.66 | hint.border.chhattisgarh | It shares a border with Chhattisgarh.
+111 | 07:56.70 | 08:01.30 | hint.border.dadra-and-nagar-haveli-and-daman-and-diu | It shares a border with Dadra and Nagar Haveli and Daman and Diu.
+112 | 08:01.62 | 08:03.84 | hint.border.delhi | It shares a border with Delhi.
+113 | 08:04.18 | 08:06.33 | hint.border.goa | It shares a border with Goa.
+114 | 08:06.66 | 08:08.97 | hint.border.gujarat | It shares a border with Gujarat.
+115 | 08:09.38 | 08:12.01 | hint.border.haryana | It shares a border with Haryana.
+116 | 08:12.34 | 08:15.19 | hint.border.himachal-pradesh | It shares a border with Himachal Pradesh.
+117 | 08:15.55 | 08:18.50 | hint.border.jammu-and-kashmir | It shares a border with Jammu and Kashmir.
+118 | 08:18.82 | 08:21.10 | hint.border.jharkhand | It shares a border with Jharkhand.
+119 | 08:21.46 | 08:24.11 | hint.border.karnataka | It shares a border with Karnataka.
+120 | 08:24.42 | 08:26.62 | hint.border.kerala | It shares a border with Kerala.
+121 | 08:26.98 | 08:29.28 | hint.border.ladakh | It shares a border with Ladakh.
+122 | 08:29.62 | 08:32.20 | hint.border.madhya-pradesh | It shares a border with Madhya Pradesh.
+123 | 08:32.58 | 08:35.43 | hint.border.maharashtra | It shares a border with Maharashtra.
+124 | 08:35.78 | 08:37.97 | hint.border.manipur | It shares a border with Manipur.
+125 | 08:38.34 | 08:40.70 | hint.border.meghalaya | It shares a border with Meghalaya.
+126 | 08:41.06 | 08:43.42 | hint.border.mizoram | It shares a border with Mizoram.
+127 | 08:43.78 | 08:46.16 | hint.border.nagaland | It shares a border with Nagaland.
+128 | 08:46.49 | 08:48.95 | hint.border.odisha | It shares a border with Odisha.
+129 | 08:49.31 | 08:51.86 | hint.border.puducherry | It shares a border with Puducherry.
+130 | 08:52.26 | 08:54.72 | hint.border.punjab | It shares a border with Punjab.
+131 | 08:55.06 | 08:57.69 | hint.border.rajasthan | It shares a border with Rajasthan.
+132 | 08:58.03 | 09:00.57 | hint.border.sikkim | It shares a border with Sikkim.
+133 | 09:00.90 | 09:03.22 | hint.border.tamil-nadu | It shares a border with Tamil Nadu.
+134 | 09:03.54 | 09:06.31 | hint.border.telangana | It shares a border with Telangana.
+135 | 09:06.66 | 09:09.19 | hint.border.tripura | It shares a border with Tripura.
+136 | 09:09.54 | 09:12.43 | hint.border.uttar-pradesh | It shares a border with Uttar Pradesh.
+137 | 09:12.74 | 09:15.29 | hint.border.uttarakhand | It shares a border with Uttarakhand.
+138 | 09:15.64 | 09:18.06 | hint.border.west-bengal | It shares a border with West Bengal.
+139 | 09:18.42 | 09:24.01 | state.ask.andaman-and-nicobar-islands | Where are the Andaman and Nicobar Islands? Drag them to their place on the map.
+140 | 09:24.44 | 09:27.81 | state.ask.andhra-pradesh | Find the home of Andhra Pradesh and drop it there.
+141 | 09:28.18 | 09:30.88 | state.ask.arunachal-pradesh | Now place Arunachal Pradesh on the map.
+142 | 09:31.22 | 09:35.01 | state.ask.assam | Where is Assam? Drag it to its place on the map.
+143 | 09:35.44 | 09:39.10 | state.ask.bihar | Find the home of Bihar and drop it there.
+144 | 09:39.46 | 09:41.91 | state.ask.chhattisgarh | Now place Chhattisgarh on the map.
+145 | 09:42.34 | 09:48.50 | state.ask.dadra-and-nagar-haveli-and-daman-and-diu | Where is Dadra and Nagar Haveli and Daman and Diu? Drag it to its place on the map.
+146 | 09:48.94 | 09:51.59 | state.ask.delhi | Find the home of Delhi and drop it there.
+147 | 09:51.93 | 09:53.85 | state.ask.goa | Now place Goa on the map.
+148 | 09:54.25 | 09:57.82 | state.ask.gujarat | Where is Gujarat? Drag it to its place on the map.
+149 | 09:58.21 | 10:01.35 | state.ask.haryana | Find the home of Haryana and drop it there.
+150 | 10:01.70 | 10:04.00 | state.ask.himachal-pradesh | Now place Himachal Pradesh on the map.
+151 | 10:04.41 | 10:08.77 | state.ask.jammu-and-kashmir | Where is Jammu and Kashmir? Drag it to its place on the map.
+152 | 10:09.18 | 10:12.13 | state.ask.jharkhand | Find the home of Jharkhand and drop it there.
+153 | 10:12.50 | 10:14.65 | state.ask.karnataka | Now place Karnataka on the map.
+154 | 10:15.06 | 10:18.75 | state.ask.kerala | Where is Kerala? Drag it to its place on the map.
+155 | 10:19.21 | 10:22.16 | state.ask.ladakh | Find the home of Ladakh and drop it there.
+156 | 10:22.49 | 10:25.18 | state.ask.madhya-pradesh | Now place Madhya Pradesh on the map.
+157 | 10:25.54 | 10:29.86 | state.ask.maharashtra | Where is Maharashtra? Drag it to its place on the map.
+158 | 10:29.95 | 10:32.77 | state.ask.manipur | Find the home of Manipur and drop it there.
+159 | 10:33.13 | 10:35.08 | state.ask.meghalaya | Now place Meghalaya on the map.
+160 | 10:35.46 | 10:39.21 | state.ask.mizoram | Where is Mizoram? Drag it to its place on the map.
+161 | 10:39.68 | 10:42.87 | state.ask.nagaland | Find the home of Nagaland and drop it there.
+162 | 10:43.21 | 10:45.36 | state.ask.odisha | Now place Odisha on the map.
+163 | 10:45.78 | 10:49.67 | state.ask.punjab | Where is Punjab? Drag it to its place on the map.
+164 | 10:50.14 | 10:53.58 | state.ask.rajasthan | Find the home of Rajasthan and drop it there.
+165 | 10:53.94 | 10:56.16 | state.ask.sikkim | Now place Sikkim on the map.
+166 | 10:56.50 | 11:00.10 | state.ask.tamil-nadu | Where is Tamil Nadu? Drag it to its place on the map.
+167 | 11:00.54 | 11:03.75 | state.ask.telangana | Find the home of Telangana and drop it there.
+168 | 11:04.09 | 11:06.30 | state.ask.tripura | Now place Tripura on the map.
+169 | 11:06.66 | 11:10.83 | state.ask.uttar-pradesh | Where is Uttar Pradesh? Drag it to its place on the map.
+170 | 11:11.26 | 11:14.67 | state.ask.uttarakhand | Find the home of Uttarakhand and drop it there.
+171 | 11:14.98 | 11:17.31 | state.ask.west-bengal | Now place West Bengal on the map.
+172 | 11:17.62 | 11:22.29 | state.where.andaman-and-nicobar-islands | The Andaman and Nicobar Islands are in the south east of India.
+173 | 11:22.66 | 11:26.34 | state.where.andhra-pradesh | Andhra Pradesh is in the south east of India.
+174 | 11:26.69 | 11:30.08 | state.where.arunachal-pradesh | Arunachal Pradesh is in the north east of India.
+175 | 11:30.42 | 11:32.98 | state.where.assam | Assam is in the north east of India.
+176 | 11:33.30 | 11:35.54 | state.where.bihar | Bihar is in the east of India.
+177 | 11:35.88 | 11:38.31 | state.where.chhattisgarh | Chhattisgarh is in central India.
+178 | 11:38.65 | 11:43.84 | state.where.dadra-and-nagar-haveli-and-daman-and-diu | Dadra and Nagar Haveli and Daman and Diu is in the west of India.
+179 | 11:44.17 | 11:46.42 | state.where.delhi | Delhi is in the north of India.
+180 | 11:46.74 | 11:49.68 | state.where.goa | Goa is in the south west of India.
+181 | 11:50.03 | 11:52.58 | state.where.gujarat | Gujarat is in the west of India.
+182 | 11:52.91 | 11:55.87 | state.where.haryana | Haryana is in the north of India.
+183 | 11:56.21 | 11:59.21 | state.where.himachal-pradesh | Himachal Pradesh is in the north of India.
+184 | 11:59.53 | 12:02.58 | state.where.jammu-and-kashmir | Jammu and Kashmir is in the north of India.
+185 | 12:02.90 | 12:05.87 | state.where.jharkhand | Jharkhand is in the east of India.
+186 | 12:06.20 | 12:09.44 | state.where.karnataka | Karnataka is in the south west of India.
+187 | 12:09.79 | 12:12.75 | state.where.kerala | Kerala is in the south west of India.
+188 | 12:13.05 | 12:15.37 | state.where.ladakh | Ladakh is in the north of India.
+189 | 12:15.69 | 12:18.50 | state.where.madhya-pradesh | Madhya Pradesh is in central India.
+190 | 12:18.82 | 12:21.72 | state.where.maharashtra | Maharashtra is in the west of India.
+191 | 12:22.09 | 12:25.20 | state.where.manipur | Manipur is in the north east of India.
+192 | 12:25.54 | 12:29.05 | state.where.meghalaya | Meghalaya is in the north east of India.
+193 | 12:29.39 | 12:32.42 | state.where.mizoram | Mizoram is in the north east of India.
+194 | 12:32.73 | 12:35.63 | state.where.nagaland | Nagaland is in the north east of India.
+195 | 12:35.94 | 12:38.50 | state.where.odisha | Odisha is in the east of India.
+196 | 12:38.83 | 12:41.43 | state.where.punjab | Punjab is in the north of India.
+197 | 12:41.79 | 12:44.92 | state.where.rajasthan | Rajasthan is in the north west of India.
+198 | 12:45.30 | 12:47.95 | state.where.sikkim | Sikkim is in the north east of India.
+199 | 12:48.26 | 12:50.94 | state.where.tamil-nadu | Tamil Nadu is in the south of India.
+200 | 12:51.31 | 12:54.22 | state.where.telangana | Telangana is in the south of India.
+201 | 12:54.58 | 12:57.25 | state.where.tripura | Tripura is in the north east of India.
+202 | 12:57.54 | 13:00.24 | state.where.uttar-pradesh | Uttar Pradesh is in the north of India.
+203 | 13:00.59 | 13:03.50 | state.where.uttarakhand | Uttarakhand is in the north of India.
+204 | 13:03.86 | 13:06.41 | state.where.west-bengal | West Bengal is in the east of India.
+205 | 13:06.46 | 13:14.35 | state.near.andhra-pradesh | Its neighbours are Chhattisgarh, Karnataka, Odisha, Puducherry, Tamil Nadu and Telangana.
+206 | 13:14.66 | 13:17.67 | state.near.arunachal-pradesh | Its neighbours are Assam and Nagaland.
+207 | 13:18.01 | 13:26.95 | state.near.assam | Its neighbours are Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Tripura and West Bengal.
+208 | 13:27.30 | 13:31.90 | state.near.bihar | Its neighbours are Jharkhand, Uttar Pradesh and West Bengal.
+209 | 13:32.26 | 13:40.74 | state.near.chhattisgarh | Its neighbours are Andhra Pradesh, Jharkhand, Madhya Pradesh, Maharashtra, Odisha, Telangana and Uttar Pradesh.
+210 | 13:41.06 | 13:44.38 | state.near.dadra-and-nagar-haveli-and-daman-and-diu | Its neighbours are Gujarat and Maharashtra.
+211 | 13:44.73 | 13:48.19 | state.near.delhi | Its neighbours are Haryana and Uttar Pradesh.
+212 | 13:48.58 | 13:51.89 | state.near.goa | Its neighbours are Karnataka and Maharashtra.
+213 | 13:52.26 | 14:00.59 | state.near.gujarat | Its neighbours are Dadra and Nagar Haveli and Daman and Diu, Madhya Pradesh, Maharashtra and Rajasthan.
+214 | 14:00.98 | 14:07.99 | state.near.haryana | Its neighbours are Chandigarh, Delhi, Himachal Pradesh, Punjab, Rajasthan and Uttar Pradesh.
+215 | 14:08.35 | 14:16.15 | state.near.himachal-pradesh | Its neighbours are Haryana, Jammu and Kashmir, Ladakh, Punjab, Uttar Pradesh and Uttarakhand.
+216 | 14:16.50 | 14:20.86 | state.near.jammu-and-kashmir | Its neighbours are Himachal Pradesh, Ladakh and Punjab.
+217 | 14:21.22 | 14:27.83 | state.near.jharkhand | Its neighbours are Bihar, Chhattisgarh, Odisha, Uttar Pradesh and West Bengal.
+218 | 14:28.18 | 14:36.08 | state.near.karnataka | Its neighbours are Andhra Pradesh, Goa, Kerala, Maharashtra, Tamil Nadu and Telangana.
+219 | 14:36.42 | 14:40.85 | state.near.kerala | Its neighbours are Karnataka, Puducherry and Tamil Nadu.
+220 | 14:41.22 | 14:45.55 | state.near.ladakh | Its neighbours are Himachal Pradesh and Jammu and Kashmir.
+221 | 14:45.94 | 14:52.98 | state.near.madhya-pradesh | Its neighbours are Chhattisgarh, Gujarat, Maharashtra, Rajasthan and Uttar Pradesh.
+222 | 14:53.37 | 15:03.47 | state.near.maharashtra | Its neighbours are Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Goa, Gujarat, Karnataka, Madhya Pradesh and Telangana.
+223 | 15:03.78 | 15:07.63 | state.near.manipur | Its neighbours are Assam, Mizoram and Nagaland.
+224 | 15:08.02 | 15:10.08 | state.near.meghalaya | Its neighbour is Assam.
+225 | 15:10.43 | 15:14.23 | state.near.mizoram | Its neighbours are Assam, Manipur and Tripura.
+226 | 15:14.58 | 15:18.81 | state.near.nagaland | Its neighbours are Arunachal Pradesh, Assam and Manipur.
+227 | 15:19.13 | 15:24.82 | state.near.odisha | Its neighbours are Andhra Pradesh, Chhattisgarh, Jharkhand and West Bengal.
+228 | 15:25.14 | 15:32.56 | state.near.punjab | Its neighbours are Chandigarh, Haryana, Himachal Pradesh, Jammu and Kashmir and Rajasthan.
+229 | 15:32.91 | 15:38.86 | state.near.rajasthan | Its neighbours are Gujarat, Haryana, Madhya Pradesh, Punjab and Uttar Pradesh.
+230 | 15:39.23 | 15:41.42 | state.near.sikkim | Its neighbour is West Bengal.
+231 | 15:41.78 | 15:47.28 | state.near.tamil-nadu | Its neighbours are Andhra Pradesh, Karnataka, Kerala and Puducherry.
+232 | 15:47.33 | 15:52.96 | state.near.telangana | Its neighbours are Andhra Pradesh, Chhattisgarh, Karnataka and Maharashtra.
+233 | 15:53.30 | 15:56.58 | state.near.tripura | Its neighbours are Assam and Mizoram.
+234 | 15:56.89 | 16:06.41 | state.near.uttar-pradesh | Its neighbours are Bihar, Chhattisgarh, Delhi, Haryana, Himachal Pradesh, Jharkhand, Madhya Pradesh, Rajasthan and Uttarakhand.
+235 | 16:06.74 | 16:10.84 | state.near.uttarakhand | Its neighbours are Himachal Pradesh and Uttar Pradesh.
+236 | 16:11.22 | 16:17.06 | state.near.west-bengal | Its neighbours are Assam, Bihar, Jharkhand, Odisha and Sikkim.
+237 | 16:17.38 | 16:27.83 | river.how | Start at the green dot and trace the river's path with your finger or mouse. When you finish, tap Check my river. To start over, tap Clear.
+238 | 16:28.18 | 16:34.40 | river.compare | The dashed line is your drawing, and the blue line is the real river. See how close you came!
+239 | 16:34.74 | 16:38.21 | river.ask.ganga | Draw the Ganga river. Start at the green dot.
+240 | 16:38.57 | 16:41.04 | river.ask.yamuna | Now trace the path of the Yamuna.
+241 | 16:41.38 | 16:44.58 | river.ask.brahmaputra | Show where the Brahmaputra flows on the map.
+242 | 16:44.98 | 16:48.13 | river.ask.indus | Draw the Indus river. Start at the green dot.
+243 | 16:48.50 | 16:51.06 | river.ask.godavari | Now trace the path of the Godavari.
+244 | 16:51.38 | 16:54.43 | river.ask.krishna | Show where the Krishna flows on the map.
+245 | 16:54.81 | 16:58.28 | river.ask.kaveri | Draw the Kaveri river. Start at the green dot.
+246 | 16:58.66 | 17:01.26 | river.ask.narmada | Now trace the path of the Narmada.
+247 | 17:01.62 | 17:04.16 | river.ask.tapi | Show where the Tapi flows on the map.
+248 | 17:04.57 | 17:08.77 | river.ask.mahanadi | Draw the Mahanadi river. Start at the green dot.
+249 | 17:09.14 | 17:11.74 | river.ask.sutlej | Now trace the path of the Sutlej.
+250 | 17:12.11 | 17:14.77 | river.ask.beas | Show where the Beas flows on the map.
+251 | 17:15.13 | 17:18.62 | river.ask.chenab | Draw the Chenab river. Start at the green dot.
+252 | 17:18.98 | 17:21.35 | river.ask.jhelum | Now trace the path of the Jhelum.
+253 | 17:21.70 | 17:24.33 | river.ask.chambal | Show where the Chambal flows on the map.
+254 | 17:24.74 | 17:28.44 | river.ask.son | Draw the Son river. Start at the green dot.
+255 | 17:28.82 | 17:31.14 | river.ask.gandak | Now trace the path of the Gandak.
+256 | 17:31.46 | 17:34.36 | river.ask.ghaghara | Show where the Ghaghara flows on the map.
+257 | 17:34.74 | 17:38.59 | river.ask.tungabhadra | Draw the Tungabhadra river. Start at the green dot.
+258 | 17:38.90 | 17:41.52 | river.ask.teesta | Now trace the path of the Teesta.
+259 | 17:41.85 | 17:48.92 | river.flows.ganga | The Ganga flows through Uttarakhand, Uttar Pradesh, Bihar, Jharkhand and West Bengal.
+260 | 17:49.21 | 17:56.34 | river.flows.yamuna | The Yamuna flows through Uttarakhand, Himachal Pradesh, Haryana, Delhi and Uttar Pradesh.
+261 | 17:56.74 | 18:00.96 | river.flows.brahmaputra | The Brahmaputra flows through Arunachal Pradesh and Assam.
+262 | 18:01.29 | 18:03.64 | river.flows.indus | The Indus flows through Ladakh.
+263 | 18:03.93 | 18:08.82 | river.flows.godavari | The Godavari flows through Maharashtra, Telangana and Andhra Pradesh.
+264 | 18:09.14 | 18:15.10 | river.flows.krishna | The Krishna flows through Maharashtra, Karnataka, Telangana and Andhra Pradesh.
+265 | 18:15.45 | 18:19.66 | river.flows.kaveri | The Kaveri flows through Karnataka, Tamil Nadu and Puducherry.
+266 | 18:20.02 | 18:25.10 | river.flows.narmada | The Narmada flows through Madhya Pradesh, Maharashtra and Gujarat.
+267 | 18:25.16 | 18:29.76 | river.flows.tapi | The Tapi flows through Madhya Pradesh, Maharashtra and Gujarat.
+268 | 18:30.11 | 18:33.90 | river.flows.mahanadi | The Mahanadi flows through Chhattisgarh and Odisha.
+269 | 18:34.25 | 18:38.06 | river.flows.sutlej | The Sutlej flows through Himachal Pradesh and Punjab.
+270 | 18:38.41 | 18:42.25 | river.flows.beas | The Beas flows through Himachal Pradesh and Punjab.
+271 | 18:42.57 | 18:46.81 | river.flows.chenab | The Chenab flows through Himachal Pradesh and Jammu and Kashmir.
+272 | 18:47.15 | 18:50.29 | river.flows.jhelum | The Jhelum flows through Jammu and Kashmir.
+273 | 18:50.65 | 18:55.93 | river.flows.chambal | The Chambal flows through Madhya Pradesh, Rajasthan and Uttar Pradesh.
+274 | 18:56.25 | 19:02.65 | river.flows.son | The Son flows through Chhattisgarh, Madhya Pradesh, Uttar Pradesh, Jharkhand and Bihar.
+275 | 19:02.97 | 19:06.43 | river.flows.gandak | The Gandak flows through Uttar Pradesh and Bihar.
+276 | 19:06.74 | 19:10.12 | river.flows.ghaghara | The Ghaghara flows through Uttar Pradesh and Bihar.
+277 | 19:10.50 | 19:16.03 | river.flows.tungabhadra | The Tungabhadra flows through Karnataka, Andhra Pradesh and Telangana.
+278 | 19:16.33 | 19:19.82 | river.flows.teesta | The Teesta flows through Sikkim and West Bengal.
+279 | 19:20.18 | 19:22.91 | river.expert | You're a real river expert now!
+280 | 19:23.21 | 19:27.99 | jigsaw.start | Drag a piece onto the board, or tap it and then tap its spot.
+281 | 19:28.41 | 19:31.55 | jigsaw.selected.1 | Now tap where that piece goes on the board.
+282 | 19:31.94 | 19:34.90 | jigsaw.selected.2 | Good pick. Now tap its spot on the board.
+283 | 19:35.22 | 19:38.92 | jigsaw.selected.3 | Where does it fit? Tap the right spot on the board.
+284 | 19:39.31 | 19:40.44 | jigsaw.fit.1 | Perfect fit!
+285 | 19:41.00 | 19:43.50 | jigsaw.fit.2 | Click! That one fits perfectly.
+286 | 19:43.85 | 19:46.42 | jigsaw.fit.3 | Yes, that's exactly where it goes.
+287 | 19:46.73 | 19:49.27 | jigsaw.fit.4 | Great match! The map is growing.
+288 | 19:49.62 | 19:51.96 | jigsaw.fit.5 | Snapped right into place!
+289 | 19:52.34 | 19:56.99 | jigsaw.miss.1 | That piece doesn't fit there. Look at the names and shapes again!
+290 | 19:57.38 | 20:02.21 | jigsaw.miss.2 | Not there. Read the state name on the piece and try another spot.
+291 | 20:02.59 | 20:08.12 | jigsaw.miss.3 | Hmm, wrong spot. Check the shape and its neighbours, then try again.
+292 | 20:08.50 | 20:15.72 | jigsaw.stuck | Stuck? Tap Peek to see the finished map for a moment, or tap Hint to see where a piece goes.
+293 | 20:16.09 | 20:19.81 | jigsaw.hint.1 | The glowing spot is where the wiggling piece goes.
+294 | 20:20.18 | 20:23.38 | jigsaw.hint.2 | See the piece wiggling? Put it in the glowing spot.
+295 | 20:23.79 | 20:27.42 | jigsaw.done | Amazing! You built the whole map of India!
+296 | 20:27.78 | 20:30.64 | round.complete.1 | Round complete! Let's see your score.
+297 | 20:30.99 | 20:33.89 | round.complete.2 | That's the end of the round. Here's how you did.
+298 | 20:34.26 | 20:37.11 | round.complete.3 | All done! Let's look at your results.
+299 | 20:37.45 | 20:41.25 | round.3stars.1 | Legendary explorer! That was an amazing round.
+300 | 20:41.65 | 20:45.63 | round.3stars.2 | Three stars! You're a true map legend.
+301 | 20:46.02 | 20:49.19 | round.2stars.1 | Great expedition! You played really well.
+302 | 20:49.55 | 20:53.48 | round.2stars.2 | Two stars! A strong round, well done.
+303 | 20:53.85 | 20:58.46 | round.1star.1 | Good effort! A little more practice and you'll do even better.
+304 | 20:58.82 | 21:02.36 | round.1star.2 | One star! You're on your way. Keep practising.
+305 | 21:02.75 | 21:05.77 | round.0stars.1 | Practice makes perfect. Let's go again!
+306 | 21:06.10 | 21:10.36 | round.0stars.2 | Every expert started here. Let's try one more round!
+307 | 21:10.65 | 21:13.42 | round.newBest.1 | New best score! Congratulations!
+308 | 21:13.78 | 21:17.46 | round.newBest.2 | You beat your best score! Fantastic!
+309 | 21:17.80 | 21:20.54 | round.practise.1 | Practise the names on the screen next time.
+310 | 21:20.89 | 21:25.90 | round.practise.2 | The names on the screen need a little more practice. Try them again soon.
+311 | 21:26.27 | 21:28.57 | country.afg | Afghanistan is in Asia.
+312 | 21:28.90 | 21:30.90 | country.arm | Armenia is in Asia.
+313 | 21:31.22 | 21:33.33 | country.aze | Azerbaijan is in Asia.
+314 | 21:33.70 | 21:35.85 | country.bgd | Bangladesh is in Asia.
+315 | 21:36.18 | 21:37.99 | country.btn | Bhutan is in Asia.
+316 | 21:38.35 | 21:40.41 | country.khm | Cambodia is in Asia.
+317 | 21:40.74 | 21:42.89 | country.geo | Georgia is in Asia.
+318 | 21:43.22 | 21:45.09 | country.ind | India is in Asia.
+319 | 21:45.46 | 21:47.67 | country.idn | Indonesia is in Asia.
+320 | 21:48.02 | 21:49.59 | country.irn | Iran is in Asia.
+321 | 21:49.93 | 21:51.54 | country.irq | Iraq is in Asia.
+322 | 21:51.85 | 21:54.23 | country.jpn | Japan is in Asia.
+323 | 21:54.57 | 21:56.47 | country.jor | Jordan is in Asia.
+324 | 21:56.83 | 21:59.09 | country.kaz | Kazakhstan is in Asia.
+325 | 21:59.46 | 22:01.54 | country.kgz | Kyrgyzstan is in Asia.
+326 | 22:01.86 | 22:03.71 | country.lao | Laos is in Asia.
+327 | 22:04.03 | 22:06.18 | country.mys | Malaysia is in Asia.
+328 | 22:06.50 | 22:08.77 | country.mng | Mongolia is in Asia.
+329 | 22:09.06 | 22:11.29 | country.mmr | Myanmar is in Asia.
+330 | 22:11.62 | 22:13.62 | country.npl | Nepal is in Asia.
+331 | 22:13.94 | 22:16.27 | country.prk | North Korea is in Asia.
+332 | 22:16.58 | 22:18.74 | country.omn | Oman is in Asia.
+333 | 22:19.08 | 22:21.20 | country.pak | Pakistan is in Asia.
+334 | 22:21.55 | 22:23.28 | country.chn | China is in Asia.
+335 | 22:23.61 | 22:25.70 | country.phl | The Philippines is in Asia.
+336 | 22:26.02 | 22:28.50 | country.sau | Saudi Arabia is in Asia.
+337 | 22:28.82 | 22:31.21 | country.kor | South Korea is in Asia.
+338 | 22:31.55 | 22:33.92 | country.lka | Sri Lanka is in Asia.
+339 | 22:34.26 | 22:35.83 | country.syr | Syria is in Asia.
+340 | 22:36.20 | 22:38.10 | country.twn | Taiwan is in Asia.
+341 | 22:38.53 | 22:40.81 | country.tjk | Tajikistan is in Asia.
+342 | 22:41.16 | 22:43.14 | country.tha | Thailand is in Asia.
+343 | 22:43.48 | 22:44.98 | country.tur | Turkey is in Asia.
+344 | 22:45.31 | 22:47.77 | country.tkm | Turkmenistan is in Asia.
+345 | 22:48.10 | 22:51.67 | country.are | The United Arab Emirates is in Asia.
+346 | 22:52.03 | 22:54.32 | country.uzb | Uzbekistan is in Asia.
+347 | 22:54.66 | 22:56.57 | country.vnm | Vietnam is in Asia.
+348 | 22:56.89 | 22:58.65 | country.yem | Yemen is in Asia.
+349 | 22:58.98 | 23:00.81 | country.alb | Albania is in Europe.
+350 | 23:01.22 | 23:03.09 | country.aut | Austria is in Europe.
+351 | 23:03.46 | 23:05.34 | country.blr | Belarus is in Europe.
+352 | 23:05.70 | 23:07.45 | country.bel | Belgium is in Europe.
+353 | 23:07.78 | 23:10.86 | country.bih | Bosnia and Herzegovina is in Europe.
+354 | 23:11.31 | 23:13.05 | country.bgr | Bulgaria is in Europe.
+355 | 23:13.47 | 23:15.53 | country.hrv | Croatia is in Europe.
+356 | 23:15.94 | 23:18.23 | country.cze | The Czech Republic is in Europe.
+357 | 23:18.57 | 23:20.27 | country.dnk | Denmark is in Europe.
+358 | 23:20.67 | 23:22.52 | country.est | Estonia is in Europe.
+359 | 23:22.93 | 23:24.66 | country.fin | Finland is in Europe.
+360 | 23:25.10 | 23:26.58 | country.fra | France is in Europe.
+361 | 23:26.98 | 23:28.62 | country.deu | Germany is in Europe.
+362 | 23:28.97 | 23:30.41 | country.grc | Greece is in Europe.
+363 | 23:30.83 | 23:32.72 | country.hun | Hungary is in Europe.
+364 | 23:33.06 | 23:34.87 | country.isl | Iceland is in Europe.
+365 | 23:35.23 | 23:36.98 | country.irl | Ireland is in Europe.
+366 | 23:37.38 | 23:39.02 | country.ita | Italy is in Europe.
+367 | 23:39.38 | 23:41.01 | country.lva | Latvia is in Europe.
+368 | 23:41.45 | 23:43.69 | country.ltu | Lithuania is in Europe.
+369 | 23:44.10 | 23:45.98 | country.mda | Moldova is in Europe.
+370 | 23:46.33 | 23:48.31 | country.nld | The Netherlands is in Europe.
+371 | 23:48.74 | 23:50.18 | country.nor | Norway is in Europe.
+372 | 23:50.60 | 23:52.01 | country.pol | Poland is in Europe.
+373 | 23:52.44 | 23:54.17 | country.prt | Portugal is in Europe.
+374 | 23:54.58 | 23:56.48 | country.rou | Romania is in Europe.
+375 | 23:56.90 | 23:58.57 | country.rus | Russia is in Europe.
+376 | 23:58.98 | 24:00.71 | country.srb | Serbia is in Europe.
+377 | 24:01.14 | 24:02.98 | country.svk | Slovakia is in Europe.
+378 | 24:03.38 | 24:04.77 | country.esp | Spain is in Europe.
+379 | 24:05.15 | 24:06.57 | country.swe | Sweden is in Europe.
+380 | 24:06.97 | 24:08.99 | country.che | Switzerland is in Europe.
+381 | 24:09.37 | 24:11.31 | country.ukr | Ukraine is in Europe.
+382 | 24:11.70 | 24:14.09 | country.gbr | The United Kingdom is in Europe.
+383 | 24:14.50 | 24:16.47 | country.dza | Algeria is in Africa.
+384 | 24:16.82 | 24:18.83 | country.ago | Angola is in Africa.
+385 | 24:19.13 | 24:20.73 | country.ben | Benin is in Africa.
+386 | 24:20.78 | 24:22.91 | country.bwa | Botswana is in Africa.
+387 | 24:23.30 | 24:25.68 | country.bfa | Burkina Faso is in Africa.
+388 | 24:26.01 | 24:27.90 | country.cmr | Cameroon is in Africa.
+389 | 24:28.25 | 24:31.33 | country.caf | The Central African Republic is in Africa.
+390 | 24:31.71 | 24:33.54 | country.tcd | Chad is in Africa.
+391 | 24:33.86 | 24:37.94 | country.cod | The Democratic Republic of the Congo is in Africa.
+392 | 24:38.26 | 24:40.39 | country.egy | Egypt is in Africa.
+393 | 24:40.75 | 24:43.20 | country.eri | Eritrea is in Africa.
+394 | 24:43.54 | 24:45.77 | country.eth | Ethiopia is in Africa.
+395 | 24:46.09 | 24:47.87 | country.gab | Gabon is in Africa.
+396 | 24:48.18 | 24:50.42 | country.gha | Ghana is in Africa.
+397 | 24:50.82 | 24:52.54 | country.gin | Guinea is in Africa.
+398 | 24:52.89 | 24:55.26 | country.civ | Ivory Coast is in Africa.
+399 | 24:55.62 | 24:57.33 | country.ken | Kenya is in Africa.
+400 | 24:57.70 | 24:59.65 | country.lbr | Liberia is in Africa.
+401 | 25:00.01 | 25:02.22 | country.lby | Libya is in Africa.
+402 | 25:02.57 | 25:05.46 | country.mdg | Madagascar is in Africa.
+403 | 25:05.78 | 25:08.30 | country.mwi | Malawi is in Africa.
+404 | 25:08.66 | 25:10.39 | country.mli | Mali is in Africa.
+405 | 25:10.74 | 25:13.65 | country.mrt | Mauritania is in Africa.
+406 | 25:14.02 | 25:15.94 | country.mar | Morocco is in Africa.
+407 | 25:16.26 | 25:18.62 | country.moz | Mozambique is in Africa.
+408 | 25:18.97 | 25:21.20 | country.nam | Namibia is in Africa.
+409 | 25:21.53 | 25:23.37 | country.ner | Niger is in Africa.
+410 | 25:23.70 | 25:26.06 | country.nga | Nigeria is in Africa.
+411 | 25:26.41 | 25:29.63 | country.cog | The Republic of the Congo is in Africa.
+412 | 25:29.94 | 25:32.01 | country.sen | Senegal is in Africa.
+413 | 25:32.35 | 25:34.86 | country.sle | Sierra Leone is in Africa.
+414 | 25:35.22 | 25:37.20 | country.som | Somalia is in Africa.
+415 | 25:37.55 | 25:39.95 | country.zaf | South Africa is in Africa.
+416 | 25:40.26 | 25:42.78 | country.sds | South Sudan is in Africa.
+417 | 25:43.13 | 25:45.03 | country.sdn | Sudan is in Africa.
+418 | 25:45.40 | 25:48.21 | country.tza | Tanzania is in Africa.
+419 | 25:48.59 | 25:50.83 | country.tgo | Togo is in Africa.
+420 | 25:51.15 | 25:53.38 | country.tun | Tunisia is in Africa.
+421 | 25:53.70 | 25:55.76 | country.uga | Uganda is in Africa.
+422 | 25:56.10 | 25:58.19 | country.zmb | Zambia is in Africa.
+423 | 25:58.50 | 26:00.78 | country.zwe | Zimbabwe is in Africa.
+424 | 26:01.14 | 26:04.09 | country.arg | Argentina is in South America.
+425 | 26:04.42 | 26:06.66 | country.bol | Bolivia is in South America.
+426 | 26:06.98 | 26:09.04 | country.bra | Brazil is in South America.
+427 | 26:09.39 | 26:11.53 | country.chl | Chile is in South America.
+428 | 26:11.87 | 26:14.74 | country.col | Colombia is in South America.
+429 | 26:15.06 | 26:17.45 | country.ecu | Ecuador is in South America.
+430 | 26:17.78 | 26:20.24 | country.guy | Guyana is in South America.
+431 | 26:20.60 | 26:23.27 | country.pry | Paraguay is in South America.
+432 | 26:23.63 | 26:25.97 | country.per | Peru is in South America.
+433 | 26:26.34 | 26:28.93 | country.sur | Suriname is in South America.
+434 | 26:29.30 | 26:31.62 | country.ury | Uruguay is in South America.
+435 | 26:32.03 | 26:34.65 | country.ven | Venezuela is in South America.
+436 | 26:34.98 | 26:37.70 | country.aus | Australia is in Oceania.
+437 | 26:38.03 | 26:40.56 | country.nzl | New Zealand is in Oceania.
+438 | 26:40.92 | 26:43.72 | country.png | Papua New Guinea is in Oceania.
+439 | 26:44.11 | 26:46.54 | country.can | Canada is in North America.
+440 | 26:46.91 | 26:49.88 | country.cri | Costa Rica is in North America.
+441 | 26:50.19 | 26:52.37 | country.cub | Cuba is in North America.
+442 | 26:52.73 | 26:55.95 | country.dom | The Dominican Republic is in North America.
+443 | 26:56.33 | 26:58.59 | country.grl | Greenland is in North America.
+444 | 26:58.90 | 27:01.49 | country.gtm | Guatemala is in North America.
+445 | 27:01.89 | 27:04.17 | country.hnd | Honduras is in North America.
+446 | 27:04.50 | 27:06.67 | country.mex | Mexico is in North America.
+447 | 27:07.06 | 27:10.14 | country.nic | Nicaragua is in North America.
+448 | 27:10.52 | 27:12.87 | country.pan | Panama is in North America.
+449 | 27:13.23 | 27:18.10 | country.usa | The United States of America is in North America.

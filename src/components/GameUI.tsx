@@ -20,10 +20,11 @@ function toggleFullscreen() {
 }
 
 function VoiceButton({ s }: { s: S }) {
-  const { voice } = useSoundSettings();
+  const { voice, voiceLang } = useSoundSettings();
+  const label = !voice ? 'Turn English voice on' : voiceLang === 'en' ? 'Switch voice to Telugu' : 'Turn voice off';
   return (
-    <IconButton accessibilityLabel={voice ? 'Turn Telugu voice off' : 'Turn Telugu voice on'} size={s(42)} onPress={toggleVoice}>
-      <VoiceIcon size={s(21)} on={voice} />
+    <IconButton accessibilityLabel={label} size={s(42)} onPress={toggleVoice}>
+      <VoiceIcon size={s(21)} on={voice} lang={voiceLang} />
     </IconButton>
   );
 }

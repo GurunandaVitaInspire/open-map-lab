@@ -258,6 +258,7 @@ function PlayGame({ map }: { map: MapDefinition }) {
     ]);
     say(
       placement ? cheerVoice(tier, message) : 'drag.skipped',
+      pts.bonus > 0 && 'streak',
       ...(placement && acc < 80 ? tipVoice(map, region, dx, dy) : []),
       // how to fix a drop is explained once a round
       acc < 100 && answers.every((a) => a.placement?.accuracy === 100) && 'drag.fix',

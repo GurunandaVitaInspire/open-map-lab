@@ -126,7 +126,7 @@ export default function RiversGame() {
     setStreak(nextStreak);
     const message = cheer(tier);
     setResults((r) => [...r, { river, score, points: score + bonus, strokes, message }]);
-    say(cheerVoice(tier, message), `river.flows.${river.id}`);
+    say(cheerVoice(tier, message), bonus > 0 && 'streak', `river.flows.${river.id}`, index === 0 && 'river.compare');
     const mid = river.pts[Math.floor(river.pts.length / 2)];
     const at = frame.toRoot(mid[0], mid[1]);
     playSfx(tier === 'perfect' ? 'perfect' : tier === 'great' ? 'great' : tier === 'good' ? 'correct' : 'wrong');

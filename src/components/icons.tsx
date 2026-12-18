@@ -68,14 +68,14 @@ export function SpeakerIcon({ size = 20, on = true, color = colors.ink }: { size
   );
 }
 
-/** Speech bubble with the Telugu letter "te". */
-export function VoiceIcon({ size = 20, on = true, color = colors.ink }: { size?: number; on?: boolean; color?: string }) {
+/** Speech bubble with the voice language: "EN" or the Telugu letter "te". */
+export function VoiceIcon({ size = 20, on = true, lang = 'en', color = colors.ink }: { size?: number; on?: boolean; lang?: 'en' | 'te'; color?: string }) {
   const tint = on ? color : '#B5ADD3';
   return (
     <Svg width={size} height={size} viewBox="0 0 24 24">
       <Path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-7l-5 4v-4H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z" fill="none" stroke={tint} strokeWidth={2.2} strokeLinejoin="round" />
-      <SvgText x={12} y={14.8} fontSize={11} fontWeight="bold" textAnchor="middle" fill={tint}>
-        తె
+      <SvgText x={12} y={lang === 'en' ? 14.2 : 14.8} fontSize={lang === 'en' ? 8.5 : 11} fontWeight="bold" textAnchor="middle" fill={tint}>
+        {lang === 'en' ? 'EN' : 'తె'}
       </SvgText>
       {!on && <Path d="M3 2l18 18" stroke={colors.coral} strokeWidth={2.4} strokeLinecap="round" />}
     </Svg>

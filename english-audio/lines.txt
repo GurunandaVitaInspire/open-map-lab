@@ -1,0 +1,449 @@
+001 | home | Welcome to Open Map Lab! Your map adventure starts now. There are six free games here. Drag, spot, build and draw your way across India and the world.
+002 | game.jigsaw | India Jigsaw. Build the map of India, one labelled piece at a time.
+003 | game.quiz | Name the State. Watch for the blinking state, then pick its correct name.
+004 | game.drag | Drag the State. Pick up each state and drop it in its home on the map.
+005 | game.rivers | India Rivers. Draw the path of each river on the map, all by yourself.
+006 | game.quizWorld | Name the Country. Watch for the blinking country, then pick its correct name.
+007 | game.world | World Explorer. Drag each country to its right place on the world map.
+008 | setup.drag.outline | This map shows only the outer border of India. You work out where each state sits.
+009 | setup.drag.inline | This map shows every state border, and each shape shows its district borders too.
+010 | setup.quiz.outline | Only India's border and the blinking state are shown. A real challenge!
+011 | setup.quiz.inline | All the state borders are shown. This is easier, and great for beginners.
+012 | setup.world.outline | This map shows only the coastlines, with no country borders. You work out where each country sits. | new
+013 | setup.world.inline | This map shows every country border, so you can see where each one fits. | new
+014 | setup.quizWorld.outline | Only the coastlines and the blinking country are shown. A real challenge! | new
+015 | setup.quizWorld.inline | All the country borders are shown. This is easier, and great for beginners. | new
+016 | setup.jigsaw.guideOn | With the picture guide on, a faint copy of the map on the board shows where each piece goes.
+017 | setup.jigsaw.guideOff | With the picture guide off, the board is empty. Read the state name on each piece to find its spot.
+018 | setup.jigsaw.note | Pieces come out of the box a few at a time. Drag them onto the board, or tap a piece and then tap its spot.
+019 | setup.rivers.note | Start at the green dot and draw the river with your finger or mouse. The faint state borders help you find your way.
+020 | drag.drop | Pick up the shape, move it over the map, and drop it where you think it belongs.
+021 | drag.country.1 | Here is a new country. Drag it to its place on the world map. | new
+022 | drag.country.2 | Where does this country belong? Drag it onto the map. | new
+023 | drag.country.3 | Let's find this country's home. Drop it where you think it is. | new
+024 | drag.skipped.1 | Skipped. Look at the green outline and remember where it is. | new
+025 | drag.skipped.2 | No problem, we skipped this one. The green outline shows its real place. | new
+026 | drag.skipped.3 | Let's skip this one. Study the green outline, so you know it next time. | new
+027 | drag.fix | Now drag it into the glowing spot. Placing it yourself helps you remember. There are no points here, it's just practice!
+028 | drag.fixed.1 | Great, now you know where it is! | new
+029 | drag.fixed.2 | That's the spot. You'll remember it next time. | new
+030 | drag.fixed.3 | Well done! Now it's in the right place. | new
+031 | streak.1 | That's a streak! You earned bonus points. | new
+032 | streak.2 | Another great one in a row. Bonus points for you! | new
+033 | streak.3 | Your streak is on fire! Keep it going. | new
+034 | tooFar.north.1 | You placed it a little too far north. | new
+035 | tooFar.north.2 | That was a bit too far north. Next time, move it a little south. | new
+036 | tooFar.south.1 | You placed it a little too far south. | new
+037 | tooFar.south.2 | That was a bit too far south. Next time, move it a little north. | new
+038 | tooFar.east.1 | You placed it a little too far east. | new
+039 | tooFar.east.2 | That was a bit too far east. Next time, move it a little west. | new
+040 | tooFar.west.1 | You placed it a little too far west. | new
+041 | tooFar.west.2 | That was a bit too far west. Next time, move it a little east. | new
+042 | tooFar.north-east.1 | You placed it a little too far north east. | new
+043 | tooFar.north-east.2 | That was a bit too far north east. Next time, move it a little south west. | new
+044 | tooFar.north-west.1 | You placed it a little too far north west. | new
+045 | tooFar.north-west.2 | That was a bit too far north west. Next time, move it a little south east. | new
+046 | tooFar.south-east.1 | You placed it a little too far south east. | new
+047 | tooFar.south-east.2 | That was a bit too far south east. Next time, move it a little north west. | new
+048 | tooFar.south-west.1 | You placed it a little too far south west. | new
+049 | tooFar.south-west.2 | That was a bit too far south west. Next time, move it a little north east. | new
+050 | cheer.perfect.1 | Bullseye! Right on target!
+051 | cheer.perfect.2 | Geo genius! That's exactly right.
+052 | cheer.perfect.3 | Pinpoint perfect! Not even a tiny bit off.
+053 | cheer.perfect.4 | Map master! You really know this map.
+054 | cheer.perfect.5 | Nailed it! What a great answer.
+055 | cheer.great.1 | Awesome! That was really good.
+056 | cheer.great.2 | So close to perfect! Just a tiny bit off.
+057 | cheer.great.3 | Sharp eyes! You found the right area.
+058 | cheer.great.4 | Brilliant! Well done.
+059 | cheer.good.1 | Nice! That's a good try.
+060 | cheer.good.2 | Getting there! You're close.
+061 | cheer.good.3 | Good placement! You're in the right region.
+062 | cheer.close.1 | Almost! Look at its neighbours, and you'll get the next one.
+063 | cheer.close.2 | Every explorer misses sometimes. Take a deep breath, you can do this!
+064 | cheer.close.3 | You're learning, and that's how great map makers start.
+065 | cheer.missed.1 | Don't worry! Look at the green outline and remember it.
+066 | cheer.missed.2 | Mistakes help draw the map in your memory. Keep going!
+067 | cheer.missed.3 | Focus mode on! You can totally get the next one.
+068 | quiz.how | One place on the map is blinking. Tap its correct name from the four choices. If you miss, you'll hear a clue. | new
+069 | quiz.state.1 | Which state is blinking on the map? | new
+070 | quiz.state.2 | Look at the blinking state. What is its name? | new
+071 | quiz.state.3 | Here is the next one. Can you name this state? | new
+072 | quiz.country.1 | Which country is blinking on the map? | new
+073 | quiz.country.2 | Look at the blinking country. What is its name? | new
+074 | quiz.country.3 | Here is the next one. Can you name this country? | new
+075 | quiz.wrong.1 | Not that one, but you can do it! Here's a clue. | new
+076 | quiz.wrong.2 | Hmm, not quite. Listen to this hint. | new
+077 | quiz.wrong.3 | That's a different place. Let this clue guide you. | new
+078 | quiz.right.1 | Eureka! You found it!
+079 | quiz.right.2 | Spot on! That's the right answer.
+080 | quiz.right.3 | You got it! Well done.
+081 | quiz.try.1.1 | Right on the first try. Perfect! | new
+082 | quiz.try.1.2 | First try, full points. Excellent! | new
+083 | quiz.try.1.3 | You knew it straight away. Perfect score! | new
+084 | quiz.try.2.1 | You got it on the second try. Well done! | new
+085 | quiz.try.2.2 | Second try, and you found it. Nice work! | new
+086 | quiz.try.2.3 | That's right! The clue helped you get there. | new
+087 | quiz.try.3.1 | You found it! Keep practising this one. | new
+088 | quiz.try.3.2 | There it is! A little more practice and you'll know it by heart. | new
+089 | quiz.try.3.3 | Got it in the end. Remember this one for next time. | new
+090 | hint.north | This state is in the north of India.
+091 | hint.south | This state is in the south of India.
+092 | hint.east | This state is in the east of India.
+093 | hint.west | This state is in the west of India.
+094 | hint.north-east | This state is in the north east of India.
+095 | hint.north-west | This state is in the north west of India.
+096 | hint.south-east | This state is in the south east of India.
+097 | hint.south-west | This state is in the south west of India.
+098 | hint.central | This state is in central India.
+099 | hint.Africa | This country is in Africa.
+100 | hint.Asia | This country is in Asia.
+101 | hint.Europe | This country is in Europe.
+102 | hint.North-America | This country is in North America.
+103 | hint.Oceania | This country is in Oceania.
+104 | hint.South-America | This country is in South America.
+105 | hint.border.andhra-pradesh | It shares a border with Andhra Pradesh.
+106 | hint.border.arunachal-pradesh | It shares a border with Arunachal Pradesh.
+107 | hint.border.assam | It shares a border with Assam.
+108 | hint.border.bihar | It shares a border with Bihar.
+109 | hint.border.chandigarh | It shares a border with Chandigarh.
+110 | hint.border.chhattisgarh | It shares a border with Chhattisgarh.
+111 | hint.border.dadra-and-nagar-haveli-and-daman-and-diu | It shares a border with Dadra and Nagar Haveli and Daman and Diu.
+112 | hint.border.delhi | It shares a border with Delhi.
+113 | hint.border.goa | It shares a border with Goa.
+114 | hint.border.gujarat | It shares a border with Gujarat.
+115 | hint.border.haryana | It shares a border with Haryana.
+116 | hint.border.himachal-pradesh | It shares a border with Himachal Pradesh.
+117 | hint.border.jammu-and-kashmir | It shares a border with Jammu and Kashmir.
+118 | hint.border.jharkhand | It shares a border with Jharkhand.
+119 | hint.border.karnataka | It shares a border with Karnataka.
+120 | hint.border.kerala | It shares a border with Kerala.
+121 | hint.border.ladakh | It shares a border with Ladakh.
+122 | hint.border.madhya-pradesh | It shares a border with Madhya Pradesh.
+123 | hint.border.maharashtra | It shares a border with Maharashtra.
+124 | hint.border.manipur | It shares a border with Manipur.
+125 | hint.border.meghalaya | It shares a border with Meghalaya.
+126 | hint.border.mizoram | It shares a border with Mizoram.
+127 | hint.border.nagaland | It shares a border with Nagaland.
+128 | hint.border.odisha | It shares a border with Odisha.
+129 | hint.border.puducherry | It shares a border with Puducherry.
+130 | hint.border.punjab | It shares a border with Punjab.
+131 | hint.border.rajasthan | It shares a border with Rajasthan.
+132 | hint.border.sikkim | It shares a border with Sikkim.
+133 | hint.border.tamil-nadu | It shares a border with Tamil Nadu.
+134 | hint.border.telangana | It shares a border with Telangana.
+135 | hint.border.tripura | It shares a border with Tripura.
+136 | hint.border.uttar-pradesh | It shares a border with Uttar Pradesh.
+137 | hint.border.uttarakhand | It shares a border with Uttarakhand.
+138 | hint.border.west-bengal | It shares a border with West Bengal.
+139 | state.ask.andaman-and-nicobar-islands | Where are the Andaman and Nicobar Islands? Drag them to their place on the map.
+140 | state.ask.andhra-pradesh | Find the home of Andhra Pradesh and drop it there.
+141 | state.ask.arunachal-pradesh | Now place Arunachal Pradesh on the map.
+142 | state.ask.assam | Where is Assam? Drag it to its place on the map.
+143 | state.ask.bihar | Find the home of Bihar and drop it there.
+144 | state.ask.chhattisgarh | Now place Chhattisgarh on the map.
+145 | state.ask.dadra-and-nagar-haveli-and-daman-and-diu | Where is Dadra and Nagar Haveli and Daman and Diu? Drag it to its place on the map.
+146 | state.ask.delhi | Find the home of Delhi and drop it there.
+147 | state.ask.goa | Now place Goa on the map.
+148 | state.ask.gujarat | Where is Gujarat? Drag it to its place on the map.
+149 | state.ask.haryana | Find the home of Haryana and drop it there.
+150 | state.ask.himachal-pradesh | Now place Himachal Pradesh on the map.
+151 | state.ask.jammu-and-kashmir | Where is Jammu and Kashmir? Drag it to its place on the map.
+152 | state.ask.jharkhand | Find the home of Jharkhand and drop it there.
+153 | state.ask.karnataka | Now place Karnataka on the map.
+154 | state.ask.kerala | Where is Kerala? Drag it to its place on the map.
+155 | state.ask.ladakh | Find the home of Ladakh and drop it there.
+156 | state.ask.madhya-pradesh | Now place Madhya Pradesh on the map.
+157 | state.ask.maharashtra | Where is Maharashtra? Drag it to its place on the map.
+158 | state.ask.manipur | Find the home of Manipur and drop it there.
+159 | state.ask.meghalaya | Now place Meghalaya on the map.
+160 | state.ask.mizoram | Where is Mizoram? Drag it to its place on the map.
+161 | state.ask.nagaland | Find the home of Nagaland and drop it there.
+162 | state.ask.odisha | Now place Odisha on the map.
+163 | state.ask.punjab | Where is Punjab? Drag it to its place on the map.
+164 | state.ask.rajasthan | Find the home of Rajasthan and drop it there.
+165 | state.ask.sikkim | Now place Sikkim on the map.
+166 | state.ask.tamil-nadu | Where is Tamil Nadu? Drag it to its place on the map.
+167 | state.ask.telangana | Find the home of Telangana and drop it there.
+168 | state.ask.tripura | Now place Tripura on the map.
+169 | state.ask.uttar-pradesh | Where is Uttar Pradesh? Drag it to its place on the map.
+170 | state.ask.uttarakhand | Find the home of Uttarakhand and drop it there.
+171 | state.ask.west-bengal | Now place West Bengal on the map.
+172 | state.where.andaman-and-nicobar-islands | The Andaman and Nicobar Islands are in the south east of India.
+173 | state.where.andhra-pradesh | Andhra Pradesh is in the south east of India.
+174 | state.where.arunachal-pradesh | Arunachal Pradesh is in the north east of India.
+175 | state.where.assam | Assam is in the north east of India.
+176 | state.where.bihar | Bihar is in the east of India.
+177 | state.where.chhattisgarh | Chhattisgarh is in central India.
+178 | state.where.dadra-and-nagar-haveli-and-daman-and-diu | Dadra and Nagar Haveli and Daman and Diu is in the west of India.
+179 | state.where.delhi | Delhi is in the north of India.
+180 | state.where.goa | Goa is in the south west of India.
+181 | state.where.gujarat | Gujarat is in the west of India.
+182 | state.where.haryana | Haryana is in the north of India.
+183 | state.where.himachal-pradesh | Himachal Pradesh is in the north of India.
+184 | state.where.jammu-and-kashmir | Jammu and Kashmir is in the north of India.
+185 | state.where.jharkhand | Jharkhand is in the east of India.
+186 | state.where.karnataka | Karnataka is in the south west of India.
+187 | state.where.kerala | Kerala is in the south west of India.
+188 | state.where.ladakh | Ladakh is in the north of India.
+189 | state.where.madhya-pradesh | Madhya Pradesh is in central India.
+190 | state.where.maharashtra | Maharashtra is in the west of India.
+191 | state.where.manipur | Manipur is in the north east of India.
+192 | state.where.meghalaya | Meghalaya is in the north east of India.
+193 | state.where.mizoram | Mizoram is in the north east of India.
+194 | state.where.nagaland | Nagaland is in the north east of India.
+195 | state.where.odisha | Odisha is in the east of India.
+196 | state.where.punjab | Punjab is in the north of India.
+197 | state.where.rajasthan | Rajasthan is in the north west of India.
+198 | state.where.sikkim | Sikkim is in the north east of India.
+199 | state.where.tamil-nadu | Tamil Nadu is in the south of India.
+200 | state.where.telangana | Telangana is in the south of India.
+201 | state.where.tripura | Tripura is in the north east of India.
+202 | state.where.uttar-pradesh | Uttar Pradesh is in the north of India.
+203 | state.where.uttarakhand | Uttarakhand is in the north of India.
+204 | state.where.west-bengal | West Bengal is in the east of India.
+205 | state.near.andhra-pradesh | Its neighbours are Chhattisgarh, Karnataka, Odisha, Puducherry, Tamil Nadu and Telangana.
+206 | state.near.arunachal-pradesh | Its neighbours are Assam and Nagaland.
+207 | state.near.assam | Its neighbours are Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Tripura and West Bengal.
+208 | state.near.bihar | Its neighbours are Jharkhand, Uttar Pradesh and West Bengal.
+209 | state.near.chhattisgarh | Its neighbours are Andhra Pradesh, Jharkhand, Madhya Pradesh, Maharashtra, Odisha, Telangana and Uttar Pradesh.
+210 | state.near.dadra-and-nagar-haveli-and-daman-and-diu | Its neighbours are Gujarat and Maharashtra.
+211 | state.near.delhi | Its neighbours are Haryana and Uttar Pradesh.
+212 | state.near.goa | Its neighbours are Karnataka and Maharashtra.
+213 | state.near.gujarat | Its neighbours are Dadra and Nagar Haveli and Daman and Diu, Madhya Pradesh, Maharashtra and Rajasthan.
+214 | state.near.haryana | Its neighbours are Chandigarh, Delhi, Himachal Pradesh, Punjab, Rajasthan and Uttar Pradesh.
+215 | state.near.himachal-pradesh | Its neighbours are Haryana, Jammu and Kashmir, Ladakh, Punjab, Uttar Pradesh and Uttarakhand.
+216 | state.near.jammu-and-kashmir | Its neighbours are Himachal Pradesh, Ladakh and Punjab.
+217 | state.near.jharkhand | Its neighbours are Bihar, Chhattisgarh, Odisha, Uttar Pradesh and West Bengal.
+218 | state.near.karnataka | Its neighbours are Andhra Pradesh, Goa, Kerala, Maharashtra, Tamil Nadu and Telangana.
+219 | state.near.kerala | Its neighbours are Karnataka, Puducherry and Tamil Nadu.
+220 | state.near.ladakh | Its neighbours are Himachal Pradesh and Jammu and Kashmir.
+221 | state.near.madhya-pradesh | Its neighbours are Chhattisgarh, Gujarat, Maharashtra, Rajasthan and Uttar Pradesh.
+222 | state.near.maharashtra | Its neighbours are Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Goa, Gujarat, Karnataka, Madhya Pradesh and Telangana.
+223 | state.near.manipur | Its neighbours are Assam, Mizoram and Nagaland.
+224 | state.near.meghalaya | Its neighbour is Assam.
+225 | state.near.mizoram | Its neighbours are Assam, Manipur and Tripura.
+226 | state.near.nagaland | Its neighbours are Arunachal Pradesh, Assam and Manipur.
+227 | state.near.odisha | Its neighbours are Andhra Pradesh, Chhattisgarh, Jharkhand and West Bengal.
+228 | state.near.punjab | Its neighbours are Chandigarh, Haryana, Himachal Pradesh, Jammu and Kashmir and Rajasthan.
+229 | state.near.rajasthan | Its neighbours are Gujarat, Haryana, Madhya Pradesh, Punjab and Uttar Pradesh.
+230 | state.near.sikkim | Its neighbour is West Bengal.
+231 | state.near.tamil-nadu | Its neighbours are Andhra Pradesh, Karnataka, Kerala and Puducherry.
+232 | state.near.telangana | Its neighbours are Andhra Pradesh, Chhattisgarh, Karnataka and Maharashtra.
+233 | state.near.tripura | Its neighbours are Assam and Mizoram.
+234 | state.near.uttar-pradesh | Its neighbours are Bihar, Chhattisgarh, Delhi, Haryana, Himachal Pradesh, Jharkhand, Madhya Pradesh, Rajasthan and Uttarakhand.
+235 | state.near.uttarakhand | Its neighbours are Himachal Pradesh and Uttar Pradesh.
+236 | state.near.west-bengal | Its neighbours are Assam, Bihar, Jharkhand, Odisha and Sikkim.
+237 | river.how | Start at the green dot and trace the river's path with your finger or mouse. When you finish, tap Check my river. To start over, tap Clear.
+238 | river.compare | The dashed line is your drawing, and the blue line is the real river. See how close you came! | new
+239 | river.ask.ganga | Draw the Ganga river. Start at the green dot.
+240 | river.ask.yamuna | Now trace the path of the Yamuna.
+241 | river.ask.brahmaputra | Show where the Brahmaputra flows on the map.
+242 | river.ask.indus | Draw the Indus river. Start at the green dot.
+243 | river.ask.godavari | Now trace the path of the Godavari.
+244 | river.ask.krishna | Show where the Krishna flows on the map.
+245 | river.ask.kaveri | Draw the Kaveri river. Start at the green dot.
+246 | river.ask.narmada | Now trace the path of the Narmada.
+247 | river.ask.tapi | Show where the Tapi flows on the map.
+248 | river.ask.mahanadi | Draw the Mahanadi river. Start at the green dot.
+249 | river.ask.sutlej | Now trace the path of the Sutlej.
+250 | river.ask.beas | Show where the Beas flows on the map.
+251 | river.ask.chenab | Draw the Chenab river. Start at the green dot.
+252 | river.ask.jhelum | Now trace the path of the Jhelum.
+253 | river.ask.chambal | Show where the Chambal flows on the map.
+254 | river.ask.son | Draw the Son river. Start at the green dot.
+255 | river.ask.gandak | Now trace the path of the Gandak.
+256 | river.ask.ghaghara | Show where the Ghaghara flows on the map.
+257 | river.ask.tungabhadra | Draw the Tungabhadra river. Start at the green dot.
+258 | river.ask.teesta | Now trace the path of the Teesta.
+259 | river.flows.ganga | The Ganga flows through Uttarakhand, Uttar Pradesh, Bihar, Jharkhand and West Bengal.
+260 | river.flows.yamuna | The Yamuna flows through Uttarakhand, Himachal Pradesh, Haryana, Delhi and Uttar Pradesh.
+261 | river.flows.brahmaputra | The Brahmaputra flows through Arunachal Pradesh and Assam.
+262 | river.flows.indus | The Indus flows through Ladakh.
+263 | river.flows.godavari | The Godavari flows through Maharashtra, Telangana and Andhra Pradesh.
+264 | river.flows.krishna | The Krishna flows through Maharashtra, Karnataka, Telangana and Andhra Pradesh.
+265 | river.flows.kaveri | The Kaveri flows through Karnataka, Tamil Nadu and Puducherry.
+266 | river.flows.narmada | The Narmada flows through Madhya Pradesh, Maharashtra and Gujarat.
+267 | river.flows.tapi | The Tapi flows through Madhya Pradesh, Maharashtra and Gujarat.
+268 | river.flows.mahanadi | The Mahanadi flows through Chhattisgarh and Odisha.
+269 | river.flows.sutlej | The Sutlej flows through Himachal Pradesh and Punjab.
+270 | river.flows.beas | The Beas flows through Himachal Pradesh and Punjab.
+271 | river.flows.chenab | The Chenab flows through Himachal Pradesh and Jammu and Kashmir.
+272 | river.flows.jhelum | The Jhelum flows through Jammu and Kashmir.
+273 | river.flows.chambal | The Chambal flows through Madhya Pradesh, Rajasthan and Uttar Pradesh.
+274 | river.flows.son | The Son flows through Chhattisgarh, Madhya Pradesh, Uttar Pradesh, Jharkhand and Bihar.
+275 | river.flows.gandak | The Gandak flows through Uttar Pradesh and Bihar.
+276 | river.flows.ghaghara | The Ghaghara flows through Uttar Pradesh and Bihar.
+277 | river.flows.tungabhadra | The Tungabhadra flows through Karnataka, Andhra Pradesh and Telangana.
+278 | river.flows.teesta | The Teesta flows through Sikkim and West Bengal.
+279 | river.expert | You're a real river expert now!
+280 | jigsaw.start | Drag a piece onto the board, or tap it and then tap its spot.
+281 | jigsaw.selected.1 | Now tap where that piece goes on the board. | new
+282 | jigsaw.selected.2 | Good pick. Now tap its spot on the board. | new
+283 | jigsaw.selected.3 | Where does it fit? Tap the right spot on the board. | new
+284 | jigsaw.fit.1 | Perfect fit! | new
+285 | jigsaw.fit.2 | Click! That one fits perfectly. | new
+286 | jigsaw.fit.3 | Yes, that's exactly where it goes. | new
+287 | jigsaw.fit.4 | Great match! The map is growing. | new
+288 | jigsaw.fit.5 | Snapped right into place! | new
+289 | jigsaw.miss.1 | That piece doesn't fit there. Look at the names and shapes again! | new
+290 | jigsaw.miss.2 | Not there. Read the state name on the piece and try another spot. | new
+291 | jigsaw.miss.3 | Hmm, wrong spot. Check the shape and its neighbours, then try again. | new
+292 | jigsaw.stuck | Stuck? Tap Peek to see the finished map for a moment, or tap Hint to see where a piece goes. | new
+293 | jigsaw.hint.1 | The glowing spot is where the wiggling piece goes. | new
+294 | jigsaw.hint.2 | See the piece wiggling? Put it in the glowing spot. | new
+295 | jigsaw.done | Amazing! You built the whole map of India!
+296 | round.complete.1 | Round complete! Let's see your score. | new
+297 | round.complete.2 | That's the end of the round. Here's how you did. | new
+298 | round.complete.3 | All done! Let's look at your results. | new
+299 | round.3stars.1 | Legendary explorer! That was an amazing round. | new
+300 | round.3stars.2 | Three stars! You're a true map legend. | new
+301 | round.2stars.1 | Great expedition! You played really well. | new
+302 | round.2stars.2 | Two stars! A strong round, well done. | new
+303 | round.1star.1 | Good effort! A little more practice and you'll do even better. | new
+304 | round.1star.2 | One star! You're on your way. Keep practising. | new
+305 | round.0stars.1 | Practice makes perfect. Let's go again! | new
+306 | round.0stars.2 | Every expert started here. Let's try one more round! | new
+307 | round.newBest.1 | New best score! Congratulations! | new
+308 | round.newBest.2 | You beat your best score! Fantastic! | new
+309 | round.practise.1 | Practise the names on the screen next time. | new
+310 | round.practise.2 | The names on the screen need a little more practice. Try them again soon. | new
+311 | country.afg | Afghanistan is in Asia.
+312 | country.arm | Armenia is in Asia.
+313 | country.aze | Azerbaijan is in Asia.
+314 | country.bgd | Bangladesh is in Asia.
+315 | country.btn | Bhutan is in Asia.
+316 | country.khm | Cambodia is in Asia.
+317 | country.geo | Georgia is in Asia.
+318 | country.ind | India is in Asia.
+319 | country.idn | Indonesia is in Asia.
+320 | country.irn | Iran is in Asia.
+321 | country.irq | Iraq is in Asia.
+322 | country.jpn | Japan is in Asia.
+323 | country.jor | Jordan is in Asia.
+324 | country.kaz | Kazakhstan is in Asia.
+325 | country.kgz | Kyrgyzstan is in Asia.
+326 | country.lao | Laos is in Asia.
+327 | country.mys | Malaysia is in Asia.
+328 | country.mng | Mongolia is in Asia.
+329 | country.mmr | Myanmar is in Asia.
+330 | country.npl | Nepal is in Asia.
+331 | country.prk | North Korea is in Asia.
+332 | country.omn | Oman is in Asia.
+333 | country.pak | Pakistan is in Asia.
+334 | country.chn | China is in Asia.
+335 | country.phl | The Philippines is in Asia.
+336 | country.sau | Saudi Arabia is in Asia.
+337 | country.kor | South Korea is in Asia.
+338 | country.lka | Sri Lanka is in Asia.
+339 | country.syr | Syria is in Asia.
+340 | country.twn | Taiwan is in Asia.
+341 | country.tjk | Tajikistan is in Asia.
+342 | country.tha | Thailand is in Asia.
+343 | country.tur | Turkey is in Asia.
+344 | country.tkm | Turkmenistan is in Asia.
+345 | country.are | The United Arab Emirates is in Asia.
+346 | country.uzb | Uzbekistan is in Asia.
+347 | country.vnm | Vietnam is in Asia.
+348 | country.yem | Yemen is in Asia.
+349 | country.alb | Albania is in Europe.
+350 | country.aut | Austria is in Europe.
+351 | country.blr | Belarus is in Europe.
+352 | country.bel | Belgium is in Europe.
+353 | country.bih | Bosnia and Herzegovina is in Europe.
+354 | country.bgr | Bulgaria is in Europe.
+355 | country.hrv | Croatia is in Europe.
+356 | country.cze | The Czech Republic is in Europe.
+357 | country.dnk | Denmark is in Europe.
+358 | country.est | Estonia is in Europe.
+359 | country.fin | Finland is in Europe.
+360 | country.fra | France is in Europe.
+361 | country.deu | Germany is in Europe.
+362 | country.grc | Greece is in Europe.
+363 | country.hun | Hungary is in Europe.
+364 | country.isl | Iceland is in Europe.
+365 | country.irl | Ireland is in Europe.
+366 | country.ita | Italy is in Europe.
+367 | country.lva | Latvia is in Europe.
+368 | country.ltu | Lithuania is in Europe.
+369 | country.mda | Moldova is in Europe.
+370 | country.nld | The Netherlands is in Europe.
+371 | country.nor | Norway is in Europe.
+372 | country.pol | Poland is in Europe.
+373 | country.prt | Portugal is in Europe.
+374 | country.rou | Romania is in Europe.
+375 | country.rus | Russia is in Europe.
+376 | country.srb | Serbia is in Europe.
+377 | country.svk | Slovakia is in Europe.
+378 | country.esp | Spain is in Europe.
+379 | country.swe | Sweden is in Europe.
+380 | country.che | Switzerland is in Europe.
+381 | country.ukr | Ukraine is in Europe.
+382 | country.gbr | The United Kingdom is in Europe.
+383 | country.dza | Algeria is in Africa.
+384 | country.ago | Angola is in Africa.
+385 | country.ben | Benin is in Africa.
+386 | country.bwa | Botswana is in Africa.
+387 | country.bfa | Burkina Faso is in Africa.
+388 | country.cmr | Cameroon is in Africa.
+389 | country.caf | The Central African Republic is in Africa.
+390 | country.tcd | Chad is in Africa.
+391 | country.cod | The Democratic Republic of the Congo is in Africa.
+392 | country.egy | Egypt is in Africa.
+393 | country.eri | Eritrea is in Africa.
+394 | country.eth | Ethiopia is in Africa.
+395 | country.gab | Gabon is in Africa.
+396 | country.gha | Ghana is in Africa.
+397 | country.gin | Guinea is in Africa.
+398 | country.civ | Ivory Coast is in Africa.
+399 | country.ken | Kenya is in Africa.
+400 | country.lbr | Liberia is in Africa.
+401 | country.lby | Libya is in Africa.
+402 | country.mdg | Madagascar is in Africa.
+403 | country.mwi | Malawi is in Africa.
+404 | country.mli | Mali is in Africa.
+405 | country.mrt | Mauritania is in Africa.
+406 | country.mar | Morocco is in Africa.
+407 | country.moz | Mozambique is in Africa.
+408 | country.nam | Namibia is in Africa.
+409 | country.ner | Niger is in Africa.
+410 | country.nga | Nigeria is in Africa.
+411 | country.cog | The Republic of the Congo is in Africa.
+412 | country.sen | Senegal is in Africa.
+413 | country.sle | Sierra Leone is in Africa.
+414 | country.som | Somalia is in Africa.
+415 | country.zaf | South Africa is in Africa.
+416 | country.sds | South Sudan is in Africa.
+417 | country.sdn | Sudan is in Africa.
+418 | country.tza | Tanzania is in Africa.
+419 | country.tgo | Togo is in Africa.
+420 | country.tun | Tunisia is in Africa.
+421 | country.uga | Uganda is in Africa.
+422 | country.zmb | Zambia is in Africa.
+423 | country.zwe | Zimbabwe is in Africa.
+424 | country.arg | Argentina is in South America.
+425 | country.bol | Bolivia is in South America.
+426 | country.bra | Brazil is in South America.
+427 | country.chl | Chile is in South America.
+428 | country.col | Colombia is in South America.
+429 | country.ecu | Ecuador is in South America.
+430 | country.guy | Guyana is in South America.
+431 | country.pry | Paraguay is in South America.
+432 | country.per | Peru is in South America.
+433 | country.sur | Suriname is in South America.
+434 | country.ury | Uruguay is in South America.
+435 | country.ven | Venezuela is in South America.
+436 | country.aus | Australia is in Oceania.
+437 | country.nzl | New Zealand is in Oceania.
+438 | country.png | Papua New Guinea is in Oceania.
+439 | country.can | Canada is in North America.
+440 | country.cri | Costa Rica is in North America.
+441 | country.cub | Cuba is in North America.
+442 | country.dom | The Dominican Republic is in North America.
+443 | country.grl | Greenland is in North America.
+444 | country.gtm | Guatemala is in North America.
+445 | country.hnd | Honduras is in North America.
+446 | country.mex | Mexico is in North America.
+447 | country.nic | Nicaragua is in North America.
+448 | country.pan | Panama is in North America.
+449 | country.usa | The United States of America is in North America.

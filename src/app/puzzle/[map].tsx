@@ -199,7 +199,7 @@ export default function PuzzleGame() {
   const miss = (id: string) => {
     setMisses((m) => ({ ...m, [id]: (m[id] ?? 0) + 1 }));
     playSfx('wrong');
-    say('jigsaw.miss');
+    say('jigsaw.miss', misses[id] === 1 && 'jigsaw.stuck'); // second wrong drop of the same piece
     setMessage({ text: "That piece doesn't fit there — look at the names and shapes!", tone: 'miss' });
     backToSlot(id);
   };

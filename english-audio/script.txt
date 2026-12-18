@@ -1,0 +1,897 @@
+Welcome to Open Map Lab! Your map adventure starts now. There are six free games here. Drag, spot, build and draw your way across India and the world.
+
+India Jigsaw. Build the map of India, one labelled piece at a time.
+
+Name the State. Watch for the blinking state, then pick its correct name.
+
+Drag the State. Pick up each state and drop it in its home on the map.
+
+India Rivers. Draw the path of each river on the map, all by yourself.
+
+Name the Country. Watch for the blinking country, then pick its correct name.
+
+World Explorer. Drag each country to its right place on the world map.
+
+This map shows only the outer border of India. You work out where each state sits.
+
+This map shows every state border, and each shape shows its district borders too.
+
+Only India's border and the blinking state are shown. A real challenge!
+
+All the state borders are shown. This is easier, and great for beginners.
+
+This map shows only the coastlines, with no country borders. You work out where each country sits.
+
+This map shows every country border, so you can see where each one fits.
+
+Only the coastlines and the blinking country are shown. A real challenge!
+
+All the country borders are shown. This is easier, and great for beginners.
+
+With the picture guide on, a faint copy of the map on the board shows where each piece goes.
+
+With the picture guide off, the board is empty. Read the state name on each piece to find its spot.
+
+Pieces come out of the box a few at a time. Drag them onto the board, or tap a piece and then tap its spot.
+
+Start at the green dot and draw the river with your finger or mouse. The faint state borders help you find your way.
+
+Pick up the shape, move it over the map, and drop it where you think it belongs.
+
+Here is a new country. Drag it to its place on the world map.
+
+Where does this country belong? Drag it onto the map.
+
+Let's find this country's home. Drop it where you think it is.
+
+Skipped. Look at the green outline and remember where it is.
+
+No problem, we skipped this one. The green outline shows its real place.
+
+Let's skip this one. Study the green outline, so you know it next time.
+
+Now drag it into the glowing spot. Placing it yourself helps you remember. There are no points here, it's just practice!
+
+Great, now you know where it is!
+
+That's the spot. You'll remember it next time.
+
+Well done! Now it's in the right place.
+
+That's a streak! You earned bonus points.
+
+Another great one in a row. Bonus points for you!
+
+Your streak is on fire! Keep it going.
+
+You placed it a little too far north.
+
+That was a bit too far north. Next time, move it a little south.
+
+You placed it a little too far south.
+
+That was a bit too far south. Next time, move it a little north.
+
+You placed it a little too far east.
+
+That was a bit too far east. Next time, move it a little west.
+
+You placed it a little too far west.
+
+That was a bit too far west. Next time, move it a little east.
+
+You placed it a little too far north east.
+
+That was a bit too far north east. Next time, move it a little south west.
+
+You placed it a little too far north west.
+
+That was a bit too far north west. Next time, move it a little south east.
+
+You placed it a little too far south east.
+
+That was a bit too far south east. Next time, move it a little north west.
+
+You placed it a little too far south west.
+
+That was a bit too far south west. Next time, move it a little north east.
+
+Bullseye! Right on target!
+
+Geo genius! That's exactly right.
+
+Pinpoint perfect! Not even a tiny bit off.
+
+Map master! You really know this map.
+
+Nailed it! What a great answer.
+
+Awesome! That was really good.
+
+So close to perfect! Just a tiny bit off.
+
+Sharp eyes! You found the right area.
+
+Brilliant! Well done.
+
+Nice! That's a good try.
+
+Getting there! You're close.
+
+Good placement! You're in the right region.
+
+Almost! Look at its neighbours, and you'll get the next one.
+
+Every explorer misses sometimes. Take a deep breath, you can do this!
+
+You're learning, and that's how great map makers start.
+
+Don't worry! Look at the green outline and remember it.
+
+Mistakes help draw the map in your memory. Keep going!
+
+Focus mode on! You can totally get the next one.
+
+One place on the map is blinking. Tap its correct name from the four choices. If you miss, you'll hear a clue.
+
+Which state is blinking on the map?
+
+Look at the blinking state. What is its name?
+
+Here is the next one. Can you name this state?
+
+Which country is blinking on the map?
+
+Look at the blinking country. What is its name?
+
+Here is the next one. Can you name this country?
+
+Not that one, but you can do it! Here's a clue.
+
+Hmm, not quite. Listen to this hint.
+
+That's a different place. Let this clue guide you.
+
+Eureka! You found it!
+
+Spot on! That's the right answer.
+
+You got it! Well done.
+
+Right on the first try. Perfect!
+
+First try, full points. Excellent!
+
+You knew it straight away. Perfect score!
+
+You got it on the second try. Well done!
+
+Second try, and you found it. Nice work!
+
+That's right! The clue helped you get there.
+
+You found it! Keep practising this one.
+
+There it is! A little more practice and you'll know it by heart.
+
+Got it in the end. Remember this one for next time.
+
+This state is in the north of India.
+
+This state is in the south of India.
+
+This state is in the east of India.
+
+This state is in the west of India.
+
+This state is in the north east of India.
+
+This state is in the north west of India.
+
+This state is in the south east of India.
+
+This state is in the south west of India.
+
+This state is in central India.
+
+This country is in Africa.
+
+This country is in Asia.
+
+This country is in Europe.
+
+This country is in North America.
+
+This country is in Oceania.
+
+This country is in South America.
+
+It shares a border with Andhra Pradesh.
+
+It shares a border with Arunachal Pradesh.
+
+It shares a border with Assam.
+
+It shares a border with Bihar.
+
+It shares a border with Chandigarh.
+
+It shares a border with Chhattisgarh.
+
+It shares a border with Dadra and Nagar Haveli and Daman and Diu.
+
+It shares a border with Delhi.
+
+It shares a border with Goa.
+
+It shares a border with Gujarat.
+
+It shares a border with Haryana.
+
+It shares a border with Himachal Pradesh.
+
+It shares a border with Jammu and Kashmir.
+
+It shares a border with Jharkhand.
+
+It shares a border with Karnataka.
+
+It shares a border with Kerala.
+
+It shares a border with Ladakh.
+
+It shares a border with Madhya Pradesh.
+
+It shares a border with Maharashtra.
+
+It shares a border with Manipur.
+
+It shares a border with Meghalaya.
+
+It shares a border with Mizoram.
+
+It shares a border with Nagaland.
+
+It shares a border with Odisha.
+
+It shares a border with Puducherry.
+
+It shares a border with Punjab.
+
+It shares a border with Rajasthan.
+
+It shares a border with Sikkim.
+
+It shares a border with Tamil Nadu.
+
+It shares a border with Telangana.
+
+It shares a border with Tripura.
+
+It shares a border with Uttar Pradesh.
+
+It shares a border with Uttarakhand.
+
+It shares a border with West Bengal.
+
+Where are the Andaman and Nicobar Islands? Drag them to their place on the map.
+
+Find the home of Andhra Pradesh and drop it there.
+
+Now place Arunachal Pradesh on the map.
+
+Where is Assam? Drag it to its place on the map.
+
+Find the home of Bihar and drop it there.
+
+Now place Chhattisgarh on the map.
+
+Where is Dadra and Nagar Haveli and Daman and Diu? Drag it to its place on the map.
+
+Find the home of Delhi and drop it there.
+
+Now place Goa on the map.
+
+Where is Gujarat? Drag it to its place on the map.
+
+Find the home of Haryana and drop it there.
+
+Now place Himachal Pradesh on the map.
+
+Where is Jammu and Kashmir? Drag it to its place on the map.
+
+Find the home of Jharkhand and drop it there.
+
+Now place Karnataka on the map.
+
+Where is Kerala? Drag it to its place on the map.
+
+Find the home of Ladakh and drop it there.
+
+Now place Madhya Pradesh on the map.
+
+Where is Maharashtra? Drag it to its place on the map.
+
+Find the home of Manipur and drop it there.
+
+Now place Meghalaya on the map.
+
+Where is Mizoram? Drag it to its place on the map.
+
+Find the home of Nagaland and drop it there.
+
+Now place Odisha on the map.
+
+Where is Punjab? Drag it to its place on the map.
+
+Find the home of Rajasthan and drop it there.
+
+Now place Sikkim on the map.
+
+Where is Tamil Nadu? Drag it to its place on the map.
+
+Find the home of Telangana and drop it there.
+
+Now place Tripura on the map.
+
+Where is Uttar Pradesh? Drag it to its place on the map.
+
+Find the home of Uttarakhand and drop it there.
+
+Now place West Bengal on the map.
+
+The Andaman and Nicobar Islands are in the south east of India.
+
+Andhra Pradesh is in the south east of India.
+
+Arunachal Pradesh is in the north east of India.
+
+Assam is in the north east of India.
+
+Bihar is in the east of India.
+
+Chhattisgarh is in central India.
+
+Dadra and Nagar Haveli and Daman and Diu is in the west of India.
+
+Delhi is in the north of India.
+
+Goa is in the south west of India.
+
+Gujarat is in the west of India.
+
+Haryana is in the north of India.
+
+Himachal Pradesh is in the north of India.
+
+Jammu and Kashmir is in the north of India.
+
+Jharkhand is in the east of India.
+
+Karnataka is in the south west of India.
+
+Kerala is in the south west of India.
+
+Ladakh is in the north of India.
+
+Madhya Pradesh is in central India.
+
+Maharashtra is in the west of India.
+
+Manipur is in the north east of India.
+
+Meghalaya is in the north east of India.
+
+Mizoram is in the north east of India.
+
+Nagaland is in the north east of India.
+
+Odisha is in the east of India.
+
+Punjab is in the north of India.
+
+Rajasthan is in the north west of India.
+
+Sikkim is in the north east of India.
+
+Tamil Nadu is in the south of India.
+
+Telangana is in the south of India.
+
+Tripura is in the north east of India.
+
+Uttar Pradesh is in the north of India.
+
+Uttarakhand is in the north of India.
+
+West Bengal is in the east of India.
+
+Its neighbours are Chhattisgarh, Karnataka, Odisha, Puducherry, Tamil Nadu and Telangana.
+
+Its neighbours are Assam and Nagaland.
+
+Its neighbours are Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Tripura and West Bengal.
+
+Its neighbours are Jharkhand, Uttar Pradesh and West Bengal.
+
+Its neighbours are Andhra Pradesh, Jharkhand, Madhya Pradesh, Maharashtra, Odisha, Telangana and Uttar Pradesh.
+
+Its neighbours are Gujarat and Maharashtra.
+
+Its neighbours are Haryana and Uttar Pradesh.
+
+Its neighbours are Karnataka and Maharashtra.
+
+Its neighbours are Dadra and Nagar Haveli and Daman and Diu, Madhya Pradesh, Maharashtra and Rajasthan.
+
+Its neighbours are Chandigarh, Delhi, Himachal Pradesh, Punjab, Rajasthan and Uttar Pradesh.
+
+Its neighbours are Haryana, Jammu and Kashmir, Ladakh, Punjab, Uttar Pradesh and Uttarakhand.
+
+Its neighbours are Himachal Pradesh, Ladakh and Punjab.
+
+Its neighbours are Bihar, Chhattisgarh, Odisha, Uttar Pradesh and West Bengal.
+
+Its neighbours are Andhra Pradesh, Goa, Kerala, Maharashtra, Tamil Nadu and Telangana.
+
+Its neighbours are Karnataka, Puducherry and Tamil Nadu.
+
+Its neighbours are Himachal Pradesh and Jammu and Kashmir.
+
+Its neighbours are Chhattisgarh, Gujarat, Maharashtra, Rajasthan and Uttar Pradesh.
+
+Its neighbours are Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Goa, Gujarat, Karnataka, Madhya Pradesh and Telangana.
+
+Its neighbours are Assam, Mizoram and Nagaland.
+
+Its neighbour is Assam.
+
+Its neighbours are Assam, Manipur and Tripura.
+
+Its neighbours are Arunachal Pradesh, Assam and Manipur.
+
+Its neighbours are Andhra Pradesh, Chhattisgarh, Jharkhand and West Bengal.
+
+Its neighbours are Chandigarh, Haryana, Himachal Pradesh, Jammu and Kashmir and Rajasthan.
+
+Its neighbours are Gujarat, Haryana, Madhya Pradesh, Punjab and Uttar Pradesh.
+
+Its neighbour is West Bengal.
+
+Its neighbours are Andhra Pradesh, Karnataka, Kerala and Puducherry.
+
+Its neighbours are Andhra Pradesh, Chhattisgarh, Karnataka and Maharashtra.
+
+Its neighbours are Assam and Mizoram.
+
+Its neighbours are Bihar, Chhattisgarh, Delhi, Haryana, Himachal Pradesh, Jharkhand, Madhya Pradesh, Rajasthan and Uttarakhand.
+
+Its neighbours are Himachal Pradesh and Uttar Pradesh.
+
+Its neighbours are Assam, Bihar, Jharkhand, Odisha and Sikkim.
+
+Start at the green dot and trace the river's path with your finger or mouse. When you finish, tap Check my river. To start over, tap Clear.
+
+The dashed line is your drawing, and the blue line is the real river. See how close you came!
+
+Draw the Ganga river. Start at the green dot.
+
+Now trace the path of the Yamuna.
+
+Show where the Brahmaputra flows on the map.
+
+Draw the Indus river. Start at the green dot.
+
+Now trace the path of the Godavari.
+
+Show where the Krishna flows on the map.
+
+Draw the Kaveri river. Start at the green dot.
+
+Now trace the path of the Narmada.
+
+Show where the Tapi flows on the map.
+
+Draw the Mahanadi river. Start at the green dot.
+
+Now trace the path of the Sutlej.
+
+Show where the Beas flows on the map.
+
+Draw the Chenab river. Start at the green dot.
+
+Now trace the path of the Jhelum.
+
+Show where the Chambal flows on the map.
+
+Draw the Son river. Start at the green dot.
+
+Now trace the path of the Gandak.
+
+Show where the Ghaghara flows on the map.
+
+Draw the Tungabhadra river. Start at the green dot.
+
+Now trace the path of the Teesta.
+
+The Ganga flows through Uttarakhand, Uttar Pradesh, Bihar, Jharkhand and West Bengal.
+
+The Yamuna flows through Uttarakhand, Himachal Pradesh, Haryana, Delhi and Uttar Pradesh.
+
+The Brahmaputra flows through Arunachal Pradesh and Assam.
+
+The Indus flows through Ladakh.
+
+The Godavari flows through Maharashtra, Telangana and Andhra Pradesh.
+
+The Krishna flows through Maharashtra, Karnataka, Telangana and Andhra Pradesh.
+
+The Kaveri flows through Karnataka, Tamil Nadu and Puducherry.
+
+The Narmada flows through Madhya Pradesh, Maharashtra and Gujarat.
+
+The Tapi flows through Madhya Pradesh, Maharashtra and Gujarat.
+
+The Mahanadi flows through Chhattisgarh and Odisha.
+
+The Sutlej flows through Himachal Pradesh and Punjab.
+
+The Beas flows through Himachal Pradesh and Punjab.
+
+The Chenab flows through Himachal Pradesh and Jammu and Kashmir.
+
+The Jhelum flows through Jammu and Kashmir.
+
+The Chambal flows through Madhya Pradesh, Rajasthan and Uttar Pradesh.
+
+The Son flows through Chhattisgarh, Madhya Pradesh, Uttar Pradesh, Jharkhand and Bihar.
+
+The Gandak flows through Uttar Pradesh and Bihar.
+
+The Ghaghara flows through Uttar Pradesh and Bihar.
+
+The Tungabhadra flows through Karnataka, Andhra Pradesh and Telangana.
+
+The Teesta flows through Sikkim and West Bengal.
+
+You're a real river expert now!
+
+Drag a piece onto the board, or tap it and then tap its spot.
+
+Now tap where that piece goes on the board.
+
+Good pick. Now tap its spot on the board.
+
+Where does it fit? Tap the right spot on the board.
+
+Perfect fit!
+
+Click! That one fits perfectly.
+
+Yes, that's exactly where it goes.
+
+Great match! The map is growing.
+
+Snapped right into place!
+
+That piece doesn't fit there. Look at the names and shapes again!
+
+Not there. Read the state name on the piece and try another spot.
+
+Hmm, wrong spot. Check the shape and its neighbours, then try again.
+
+Stuck? Tap Peek to see the finished map for a moment, or tap Hint to see where a piece goes.
+
+The glowing spot is where the wiggling piece goes.
+
+See the piece wiggling? Put it in the glowing spot.
+
+Amazing! You built the whole map of India!
+
+Round complete! Let's see your score.
+
+That's the end of the round. Here's how you did.
+
+All done! Let's look at your results.
+
+Legendary explorer! That was an amazing round.
+
+Three stars! You're a true map legend.
+
+Great expedition! You played really well.
+
+Two stars! A strong round, well done.
+
+Good effort! A little more practice and you'll do even better.
+
+One star! You're on your way. Keep practising.
+
+Practice makes perfect. Let's go again!
+
+Every expert started here. Let's try one more round!
+
+New best score! Congratulations!
+
+You beat your best score! Fantastic!
+
+Practise the names on the screen next time.
+
+The names on the screen need a little more practice. Try them again soon.
+
+Afghanistan is in Asia.
+
+Armenia is in Asia.
+
+Azerbaijan is in Asia.
+
+Bangladesh is in Asia.
+
+Bhutan is in Asia.
+
+Cambodia is in Asia.
+
+Georgia is in Asia.
+
+India is in Asia.
+
+Indonesia is in Asia.
+
+Iran is in Asia.
+
+Iraq is in Asia.
+
+Japan is in Asia.
+
+Jordan is in Asia.
+
+Kazakhstan is in Asia.
+
+Kyrgyzstan is in Asia.
+
+Laos is in Asia.
+
+Malaysia is in Asia.
+
+Mongolia is in Asia.
+
+Myanmar is in Asia.
+
+Nepal is in Asia.
+
+North Korea is in Asia.
+
+Oman is in Asia.
+
+Pakistan is in Asia.
+
+China is in Asia.
+
+The Philippines is in Asia.
+
+Saudi Arabia is in Asia.
+
+South Korea is in Asia.
+
+Sri Lanka is in Asia.
+
+Syria is in Asia.
+
+Taiwan is in Asia.
+
+Tajikistan is in Asia.
+
+Thailand is in Asia.
+
+Turkey is in Asia.
+
+Turkmenistan is in Asia.
+
+The United Arab Emirates is in Asia.
+
+Uzbekistan is in Asia.
+
+Vietnam is in Asia.
+
+Yemen is in Asia.
+
+Albania is in Europe.
+
+Austria is in Europe.
+
+Belarus is in Europe.
+
+Belgium is in Europe.
+
+Bosnia and Herzegovina is in Europe.
+
+Bulgaria is in Europe.
+
+Croatia is in Europe.
+
+The Czech Republic is in Europe.
+
+Denmark is in Europe.
+
+Estonia is in Europe.
+
+Finland is in Europe.
+
+France is in Europe.
+
+Germany is in Europe.
+
+Greece is in Europe.
+
+Hungary is in Europe.
+
+Iceland is in Europe.
+
+Ireland is in Europe.
+
+Italy is in Europe.
+
+Latvia is in Europe.
+
+Lithuania is in Europe.
+
+Moldova is in Europe.
+
+The Netherlands is in Europe.
+
+Norway is in Europe.
+
+Poland is in Europe.
+
+Portugal is in Europe.
+
+Romania is in Europe.
+
+Russia is in Europe.
+
+Serbia is in Europe.
+
+Slovakia is in Europe.
+
+Spain is in Europe.
+
+Sweden is in Europe.
+
+Switzerland is in Europe.
+
+Ukraine is in Europe.
+
+The United Kingdom is in Europe.
+
+Algeria is in Africa.
+
+Angola is in Africa.
+
+Benin is in Africa.
+
+Botswana is in Africa.
+
+Burkina Faso is in Africa.
+
+Cameroon is in Africa.
+
+The Central African Republic is in Africa.
+
+Chad is in Africa.
+
+The Democratic Republic of the Congo is in Africa.
+
+Egypt is in Africa.
+
+Eritrea is in Africa.
+
+Ethiopia is in Africa.
+
+Gabon is in Africa.
+
+Ghana is in Africa.
+
+Guinea is in Africa.
+
+Ivory Coast is in Africa.
+
+Kenya is in Africa.
+
+Liberia is in Africa.
+
+Libya is in Africa.
+
+Madagascar is in Africa.
+
+Malawi is in Africa.
+
+Mali is in Africa.
+
+Mauritania is in Africa.
+
+Morocco is in Africa.
+
+Mozambique is in Africa.
+
+Namibia is in Africa.
+
+Niger is in Africa.
+
+Nigeria is in Africa.
+
+The Republic of the Congo is in Africa.
+
+Senegal is in Africa.
+
+Sierra Leone is in Africa.
+
+Somalia is in Africa.
+
+South Africa is in Africa.
+
+South Sudan is in Africa.
+
+Sudan is in Africa.
+
+Tanzania is in Africa.
+
+Togo is in Africa.
+
+Tunisia is in Africa.
+
+Uganda is in Africa.
+
+Zambia is in Africa.
+
+Zimbabwe is in Africa.
+
+Argentina is in South America.
+
+Bolivia is in South America.
+
+Brazil is in South America.
+
+Chile is in South America.
+
+Colombia is in South America.
+
+Ecuador is in South America.
+
+Guyana is in South America.
+
+Paraguay is in South America.
+
+Peru is in South America.
+
+Suriname is in South America.
+
+Uruguay is in South America.
+
+Venezuela is in South America.
+
+Australia is in Oceania.
+
+New Zealand is in Oceania.
+
+Papua New Guinea is in Oceania.
+
+Canada is in North America.
+
+Costa Rica is in North America.
+
+Cuba is in North America.
+
+The Dominican Republic is in North America.
+
+Greenland is in North America.
+
+Guatemala is in North America.
+
+Honduras is in North America.
+
+Mexico is in North America.
+
+Nicaragua is in North America.
+
+Panama is in North America.
+
+The United States of America is in North America.

@@ -26,9 +26,10 @@ const VOLUME: Partial<Record<Sfx, number>> = { tap: 0.5, pickup: 0.6, drop: 0.6,
 const MUSIC_VOLUME = 0.3;
 const KEY = 'sound-settings';
 
-type Settings = { sfx: boolean; music: boolean; voice: boolean };
-// Effects and voice on, music off by default (music on a classroom smartboard can be disruptive).
-let settings: Settings = { sfx: true, music: false, voice: true };
+export type VoiceLang = 'en' | 'te';
+type Settings = { sfx: boolean; music: boolean; voice: boolean; voiceLang: VoiceLang };
+// Effects and English voice on, music off by default (music on a classroom smartboard can be disruptive).
+let settings: Settings = { sfx: true, music: false, voice: true, voiceLang: 'en' };
 const listeners = new Set<() => void>();
 const players: Partial<Record<Sfx, AudioPlayer>> = {};
 let music: AudioPlayer | null = null;
@@ -117,16 +118,23 @@ export function toggleMusic() {
   save();
 }
 
-// ---- recorded Telugu voice ---------------------------------------------------------
+// ---- recorded voice, English or Telugu -------------------------------------------------
 
+// separate downloads, like the world map, so they never slow the first page load
+const TABLES = {
+  en: () => import('../data/voiceClipsEn').then((m) => m.VOICE_CLIPS),
+  te: () => import('../data/voiceClips').then((m) => m.VOICE_CLIPS),
+};
 let voice: AudioPlayer | null = null;
-let clips: Record<string, number> | null = null;
+const clips: Partial<Record<VoiceLang, Record<string, number>>> = {};
+const lastPick: Record<string, string> = {};
 let said: string[] = []; // the latest request, repeated when the voice is switched back on
 let queue: string[] = [];
 
 /**
  * Says these recorded lines one after another, replacing whatever is being said.
- * The keys are listed in telugu-audio/lines.txt; empty ones are skipped.
+ * The keys are listed in english-audio/lines.txt and telugu-audio/lines.txt; missing ones are skipped.
+ * A key with numbered wordings (quiz.wrong.1, quiz.wrong.2 …) plays one of them, never the same twice in a row.
  */
 export function say(...keys: (string | false | undefined)[]) {
   said = keys.filter((k): k is string => !!k);
@@ -142,8 +150,8 @@ async function speak() {
   try {
     voice?.pause();
     if (!settings.voice || !request.length) return;
-    // a separate download, like the world map, so it never slows the first page load
-    clips ??= (await import('../data/voiceClips')).VOICE_CLIPS;
+    const lang = settings.voiceLang;
+    clips[lang] ??= await TABLES[lang]();
     if (queue === request) nextClip(); // unless something newer was asked for meanwhile
   } catch {
     // the game works without the voice
@@ -153,7 +161,7 @@ async function speak() {
 function nextClip() {
   const key = queue.shift();
   if (!key) return;
-  const clip = clips?.[key];
+  const clip = pickClip(clips[settings.voiceLang] ?? {}, key);
   if (!clip) {
     if (__DEV__) console.warn(`No voice clip for "${key}"`);
     nextClip();
@@ -174,8 +182,23 @@ function nextClip() {
   voice.play();
 }
 
+function pickClip(table: Record<string, number>, key: string) {
+  if (table[key]) return table[key];
+  const options = Object.keys(table).filter((k) => k.startsWith(`${key}.`) && /^\d+$/.test(k.slice(key.length + 1)));
+  const fresh = options.length > 1 ? options.filter((k) => k !== lastPick[key]) : options;
+  const k = fresh[Math.floor(Math.random() * fresh.length)];
+  if (!k) return undefined;
+  lastPick[key] = k;
+  return table[k];
+}
+
+/** English, then Telugu, then off. */
 export function toggleVoice() {
-  settings = { ...settings, voice: !settings.voice };
+  settings = !settings.voice
+    ? { ...settings, voice: true, voiceLang: 'en' }
+    : settings.voiceLang === 'en'
+      ? { ...settings, voiceLang: 'te' }
+      : { ...settings, voice: false };
   save();
   speak();
 }
