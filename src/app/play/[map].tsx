@@ -569,7 +569,7 @@ function ResultBlock({ answer, s, board, streak, map, mode }: { answer: Answer; 
   const r = rate(p?.accuracy ?? 0);
   const low = !p || p.accuracy < 50;
   const districts = mode === 'inline' && answer.region.districts?.length ? ` · ${answer.region.districts.length} districts` : '';
-  const distance = p ? (p.km < 10 ? 'Right on the spot' : `Off by ~${p.km.toLocaleString()} km`) : '';
+  const distance = p ? (p.km < 10 ? 'Right on the spot' : `Off by ~${String(p.km).replace(/\B(?=(\d{3})+$)/g, ',')} km`) : '';
 
   if (low) {
     // Motivating, calm feedback for a miss: no red alarm, a clear next step.
