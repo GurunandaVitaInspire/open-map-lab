@@ -109,10 +109,10 @@ function ParticleView({ p, progress, origin }: { p: Particle; progress: Animated
 
 // Fixed particle sets per kind (kept small: these are the busiest frames in the app).
 const BURSTS: Record<CelebrationKind, Particle[]> = {
-  perfect: burst(30, [260, 520], 900, [9, 15], ['square', 'ribbon', 'circle', 'star'], 11),
-  great: burst(18, [160, 320], 700, [8, 12], ['square', 'ribbon', 'circle'], 23),
-  good: burst(8, [70, 130], 260, [9, 12], ['star'], 37),
-  sparkle: burst(10, [60, 140], 220, [8, 13], ['star', 'circle'], 41),
+  perfect: burst(16, [260, 520], 900, [10, 16], ['square', 'ribbon', 'circle', 'star'], 11),
+  great: burst(10, [160, 320], 700, [9, 13], ['square', 'ribbon', 'circle'], 23),
+  good: burst(5, [70, 130], 260, [10, 13], ['star'], 37),
+  sparkle: burst(6, [60, 140], 220, [9, 14], ['star', 'circle'], 41),
 };
 
 function shapeStyle(p: Particle) {
@@ -182,7 +182,7 @@ export function Celebration({ kind, origin, width, height, caption, trigger }: P
   const particles = BURSTS[kind];
   const rw = Math.round(width / 100) * 100;
   const rh = Math.round(height / 100) * 100;
-  const rainParticles = useMemo(() => (kind === 'perfect' ? rain(18, rw, rh) : []), [kind, rw, rh]);
+  const rainParticles = useMemo(() => (kind === 'perfect' ? rain(10, rw, rh) : []), [kind, rw, rh]);
   const burstMs = kind === 'perfect' ? 1700 : kind === 'great' ? 1300 : 1000;
 
   useEffect(() => {
