@@ -10,7 +10,7 @@ const CLOUDS = [
   { src: require('../../../assets/scene/cloud-2.webp'), ratio: 541 / 640 },
   { src: require('../../../assets/scene/cloud-3.webp'), ratio: 476 / 640 },
 ];
-const EARTH = require('../../../assets/scene/earth.jpg');
+const EARTH = require('../../../assets/scene/earth.webp');
 const EARTH_CLOUDS = require('../../../assets/scene/earth-clouds.webp');
 const BALLOON = require('../../../assets/scene/balloon.webp');
 const BALLOON_RATIO = 305 / 240;

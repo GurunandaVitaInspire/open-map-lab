@@ -5,7 +5,7 @@ MIT-licensed project. They were resized, re-coloured or re-encoded for the web.
 
 | File | What | Source | Licence |
 |------|------|--------|---------|
-| `earth.jpg` | Spinning Earth surface (1024×512) | NASA Visible Earth, *Blue Marble: Land Surface, Shallow Water, and Shaded Topography* (`land_shallow_topo_2048.jpg`, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Land_shallow_topo_2048.jpg)) | Public domain (NASA). Credit: NASA |
+| `earth.webp` | Spinning Earth surface (1024×512) | NASA Visible Earth, *Blue Marble: Land Surface, Shallow Water, and Shaded Topography* (`land_shallow_topo_2048.jpg`, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Land_shallow_topo_2048.jpg)) | Public domain (NASA). Credit: NASA |
 | `earth-clouds.webp` | Clouds on the globe (white with transparency) | *Fair Weather Cloud Map*, Natural Earth III by Tom Patterson, from NASA Blue Marble clouds ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fair_Weather_Cloud_Map.jpg)) | Public domain |
 | `cloud-1.webp`, `cloud-2.webp`, `cloud-3.webp` | Clouds drifting across the sky (re-lit white) | *Clouds with transparency* by WickedInsignia ([OpenGameArt](https://opengameart.org/content/clouds-with-transparency)), files `fx_cloudalpha03/06/10` | CC0 |
 | `balloon.webp` | Hot-air balloon (cut out of its background) | *Hot Air Balloon Over Arkansas River* ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_Over_Arkansas_River.png)) | CC0 |

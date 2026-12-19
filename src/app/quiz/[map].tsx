@@ -101,7 +101,10 @@ function QuizGame({ map }: { map: MapDefinition }) {
   }, [q, unit, index]);
 
   // the neighbour named in the second hint: one that is not among the options, if there is one
-  const near = (q?.region.neighbors ?? []).map((id) => map.data.regions.find((r) => r.id === id)).filter((r): r is Region => !!r);
+  const near = useMemo(
+    () => (q?.region.neighbors ?? []).map((id) => map.data.regions.find((r) => r.id === id)).filter((r): r is Region => !!r),
+    [q, map],
+  );
   const hintRegion = near.find((r) => !q.options.includes(r)) ?? near[0];
   // border lines were recorded for states only; for a country the voice repeats its continent
   const bordersRecorded = unit === 'state';
